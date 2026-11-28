@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-28T14:06:16.175149+00:00",
+  "updated_at": "2026-11-28T21:42:51.391047+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -852,6 +852,20 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1004201359575-388-HJyS4OLjYAs",
+              "source_key": "-1004201359575:388:HJyS4OLjYAs",
+              "title": "Unit: 10 & Rearrange",
+              "topic": "ENGLISH",
+              "date": "2026-11-28T18:10:43+00:00",
+              "telegram_message_id": 388,
+              "resources": [],
+              "video_id": "HJyS4OLjYAs",
+              "url": "https://www.youtube.com/watch?v=HJyS4OLjYAs",
+              "duration_attempts": 1,
+              "duration_seconds": 7515,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-383-I0ndZkJpsY0",
               "source_key": "-1004201359575:383:I0ndZkJpsY0",
@@ -15424,6 +15438,30 @@
               "url": "https://www.youtube.com/watch?v=v_DpB1q4pfA",
               "duration_attempts": 1,
               "duration_seconds": 7931,
+              "duration_checked": true
+            }
+          ]
+        },
+        {
+          "name": "CHEMISTRY",
+          "classes": [
+            {
+              "id": "cv--1004422905051-906-IjrgHPJudZk",
+              "source_key": "-1004422905051:906:IjrgHPJudZk",
+              "title": "Regular Live Class Chemistry-01",
+              "topic": "CHEMISTRY",
+              "date": "2026-11-28T15:26:01+00:00",
+              "telegram_message_id": 906,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "IjrgHPJudZk",
+              "url": "https://www.youtube.com/watch?v=IjrgHPJudZk",
+              "duration_attempts": 1,
+              "duration_seconds": 8670,
               "duration_checked": true
             }
           ]
