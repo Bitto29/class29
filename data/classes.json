@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-28T21:42:51.391047+00:00",
+  "updated_at": "2026-11-29T19:11:59.722958+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-137-QDIGIEfUprM",
+              "source_key": "-1003984486117:137:QDIGIEfUprM",
+              "title": "বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন, জীবন ও বৃক্ষ, সুচেতনা",
+              "topic": "BANGLA",
+              "date": "2026-11-29T18:25:17+00:00",
+              "telegram_message_id": 137,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/16Q_bVkpXFx6QRxUt_qZz2Jke0j1i7B6E/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "QDIGIEfUprM",
+              "url": "https://www.youtube.com/watch?v=QDIGIEfUprM",
+              "duration_attempts": 1,
+              "duration_seconds": 4424,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-130-Dwj_GxYzfjE",
               "source_key": "-1003984486117:130:Dwj_GxYzfjE",
@@ -142,6 +161,44 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1003984486117-136-xljlpEkA-MM",
+              "source_key": "-1003984486117:136:xljlpEkA-MM",
+              "title": "Preposition",
+              "topic": "ENGLISH",
+              "date": "2026-11-29T18:25:07+00:00",
+              "telegram_message_id": 136,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1Acrf9h_749meZxnp0d6UaO2spiPdph0F/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "xljlpEkA-MM",
+              "url": "https://www.youtube.com/watch?v=xljlpEkA-MM",
+              "duration_attempts": 1,
+              "duration_seconds": 10131,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-135-c9G6UZ5YQ5Y",
+              "source_key": "-1003984486117:135:c9G6UZ5YQ5Y",
+              "title": "Modifier",
+              "topic": "ENGLISH",
+              "date": "2026-11-29T18:25:07+00:00",
+              "telegram_message_id": 135,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1D7p256AS3pHjtO0Styq2nHvy9LrAThkd/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "c9G6UZ5YQ5Y",
+              "url": "https://www.youtube.com/watch?v=c9G6UZ5YQ5Y",
+              "duration_attempts": 1,
+              "duration_seconds": 9256,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-132-nRXRAyMiD6w",
               "source_key": "-1003984486117:132:nRXRAyMiD6w",
@@ -852,6 +909,25 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1004201359575-389-kZ_vo61dJpQ",
+              "source_key": "-1004201359575:389:kZ_vo61dJpQ",
+              "title": "Unit 7-Youthful Achievers",
+              "topic": "ENGLISH",
+              "date": "2026-11-29T16:50:57+00:00",
+              "telegram_message_id": 389,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1RQBO1LA4sva6caUEbYwsDp6rLQ0Q-CF2/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "kZ_vo61dJpQ",
+              "url": "https://www.youtube.com/watch?v=kZ_vo61dJpQ",
+              "duration_attempts": 1,
+              "duration_seconds": 9256,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-388-HJyS4OLjYAs",
               "source_key": "-1004201359575:388:HJyS4OLjYAs",
@@ -16152,6 +16228,30 @@
                   "label": "Google Drive"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "name": "MATH",
+          "classes": [
+            {
+              "id": "cv--1004422905051-930-UilfMinuqcg",
+              "source_key": "-1004422905051:930:UilfMinuqcg",
+              "title": "Regular Live Class H.Math-01",
+              "topic": "MATH",
+              "date": "2026-11-29T13:16:40+00:00",
+              "telegram_message_id": 930,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "UilfMinuqcg",
+              "url": "https://www.youtube.com/watch?v=UilfMinuqcg",
+              "duration_attempts": 1,
+              "duration_seconds": 8435,
+              "duration_checked": true
             }
           ]
         },
