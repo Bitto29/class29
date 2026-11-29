@@ -176,7 +176,7 @@ async function getYouTubeTitle(videoId) {
 }
 async function resolveYouTubeTitles(videos) {
   await Promise.all((videos || []).map(async video => {
-    if (!video.video_id || !isGeneric(video.title)) return;
+    if (!video.video_id) return;
     const title = await getYouTubeTitle(video.video_id);
     if (!title) return;
     video.label = title;
