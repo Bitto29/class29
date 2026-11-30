@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-30T10:32:24.601381+00:00",
+  "updated_at": "2026-11-30T23:39:25.598455+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -909,6 +909,34 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1004201359575-392-cyzQv3JONh8",
+              "source_key": "-1004201359575:392:cyzQv3JONh8",
+              "title": "Unit 9-Adolescence | Part 2",
+              "topic": "ENGLISH",
+              "date": "2026-11-30T13:14:44+00:00",
+              "telegram_message_id": 392,
+              "resources": [],
+              "video_id": "cyzQv3JONh8",
+              "url": "https://www.youtube.com/watch?v=cyzQv3JONh8",
+              "duration_attempts": 1,
+              "duration_seconds": 10158,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-391-cyzQv3JONh8",
+              "source_key": "-1004201359575:391:cyzQv3JONh8",
+              "title": "Unit 9-Adolescence | Part 1",
+              "topic": "ENGLISH",
+              "date": "2026-11-30T13:14:44+00:00",
+              "telegram_message_id": 391,
+              "resources": [],
+              "video_id": "cyzQv3JONh8",
+              "url": "https://www.youtube.com/watch?v=cyzQv3JONh8",
+              "duration_attempts": 1,
+              "duration_seconds": 10158,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-389-kZ_vo61dJpQ",
               "source_key": "-1004201359575:389:kZ_vo61dJpQ",
@@ -15538,6 +15566,49 @@
           ]
         },
         {
+          "name": "BIOLOGY",
+          "classes": [
+            {
+              "id": "cv--1004422905051-949-vTZwE2ncKJo",
+              "source_key": "-1004422905051:949:vTZwE2ncKJo",
+              "title": "Regular Live Class Biology-02",
+              "topic": "BIOLOGY",
+              "date": "2026-11-30T17:56:10+00:00",
+              "telegram_message_id": 949,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "vTZwE2ncKJo",
+              "url": "https://www.youtube.com/watch?v=vTZwE2ncKJo",
+              "duration_attempts": 1,
+              "duration_seconds": 6318,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-948-MWRj3qVLgZE",
+              "source_key": "-1004422905051:948:MWRj3qVLgZE",
+              "title": "Regular Live Class Biology-01",
+              "topic": "BIOLOGY",
+              "date": "2026-11-30T17:55:24+00:00",
+              "telegram_message_id": 948,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "MWRj3qVLgZE",
+              "url": "https://www.youtube.com/watch?v=MWRj3qVLgZE",
+              "duration_attempts": 1,
+              "duration_seconds": 7767,
+              "duration_checked": true
+            }
+          ]
+        },
+        {
           "name": "CHEMISTRY",
           "classes": [
             {
@@ -16253,6 +16324,25 @@
         {
           "name": "MATH",
           "classes": [
+            {
+              "id": "cv--1004422905051-950-qhlkkrhoFoQ",
+              "source_key": "-1004422905051:950:qhlkkrhoFoQ",
+              "title": "Regular Live Class H.Math-02",
+              "topic": "MATH",
+              "date": "2026-11-30T17:56:53+00:00",
+              "telegram_message_id": 950,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "qhlkkrhoFoQ",
+              "url": "https://www.youtube.com/watch?v=qhlkkrhoFoQ",
+              "duration_attempts": 1,
+              "duration_seconds": 8118,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004422905051-930-UilfMinuqcg",
               "source_key": "-1004422905051:930:UilfMinuqcg",
