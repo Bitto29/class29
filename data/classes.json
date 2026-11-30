@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-30T01:28:36.120676+00:00",
+  "updated_at": "2026-11-30T10:32:24.601381+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -16318,6 +16318,30 @@
                   "label": "Google Drive"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "name": "PHYSICS",
+          "classes": [
+            {
+              "id": "cv--1004422905051-938-4wyUNMpuc28",
+              "source_key": "-1004422905051:938:4wyUNMpuc28",
+              "title": "Regular Live Class Physics-01",
+              "topic": "PHYSICS",
+              "date": "2026-11-30T10:17:34+00:00",
+              "telegram_message_id": 938,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "4wyUNMpuc28",
+              "url": "https://www.youtube.com/watch?v=4wyUNMpuc28",
+              "duration_attempts": 1,
+              "duration_seconds": 9476,
+              "duration_checked": true
             }
           ]
         }
