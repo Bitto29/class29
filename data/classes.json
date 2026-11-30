@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-29T19:11:59.722958+00:00",
+  "updated_at": "2026-11-30T01:28:36.120676+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1624,6 +1624,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-390-zs2NhKdbzkI",
+              "source_key": "-1004201359575:390:zs2NhKdbzkI",
+              "title": "Programming Language (প্রোগ্রামিং ভাষা) -02",
+              "topic": "ICT",
+              "date": "2026-11-29T19:26:10+00:00",
+              "telegram_message_id": 390,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1rlQv6e_hMcnYbQupltauYyCVkS551eIc/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "zs2NhKdbzkI",
+              "url": "https://www.youtube.com/watch?v=zs2NhKdbzkI",
+              "duration_attempts": 1,
+              "duration_seconds": 12825,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-379-yYVUIXmR324",
               "source_key": "-1004201359575:379:yYVUIXmR324",
