@@ -185,3 +185,80 @@ body { overflow-x:hidden; }
 
 /* YouTube class duration */
 .item small { display:block; margin-top:3px; }
+
+
+/* Subject-level notification preferences */
+.subject-card { gap:14px; padding:18px; }
+.subject-card-link { display:flex; flex-direction:column; gap:10px; min-width:0; }
+.subject-card .new-badge { top:12px; right:12px; }
+.notify-toggle {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  width:max-content;
+  max-width:100%;
+  padding:8px 11px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:#0c1525;
+  color:var(--muted);
+  font:600 11px/1.2 "DM Sans","Hind Siliguri",system-ui,sans-serif;
+  cursor:pointer;
+  transition:border-color .15s,background .15s,color .15s;
+}
+.notify-toggle:hover { border-color:var(--blue); color:var(--text); }
+.notify-toggle:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+.notify-dot { width:7px; height:7px; flex:none; border-radius:50%; background:#77849a; }
+.notify-toggle[aria-pressed="false"] { color:#b6eadb; }
+.notify-toggle[aria-pressed="false"] .notify-dot { background:var(--mint); box-shadow:0 0 10px #75e0c266; }
+.subject-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:-9px 0 18px; }
+.preference-note { color:var(--muted); font-size:11px; }
+
+/* Wider desktop canvas and subtle side lighting */
+@media (min-width:1100px) {
+  .shell { max-width:1360px; padding:36px 28px 60px; position:relative; z-index:1; }
+  .topbar { padding-inline:clamp(24px,calc((100vw - 1360px)/2),120px); }
+  .watch { grid-template-columns:minmax(0,1fr) minmax(300px,360px); gap:28px; }
+  body::before, body::after {
+    content:"";
+    position:fixed;
+    top:18vh;
+    width:min(22vw,320px);
+    height:64vh;
+    border-radius:50%;
+    filter:blur(78px);
+    opacity:.22;
+    pointer-events:none;
+    z-index:0;
+  }
+  body::before { left:-230px; background:radial-gradient(ellipse at center,#1b579d 0,transparent 70%); }
+  body::after { right:-230px; background:radial-gradient(ellipse at center,#126c70 0,transparent 70%); }
+}
+
+/* Keep all five video actions usable on narrow screens */
+@media (max-width:600px) {
+  .nav {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) 42px;
+    grid-template-areas:"prev next full" "youtube lite full";
+    align-items:stretch;
+    gap:7px;
+  }
+  .nav .prev-btn { grid-area:prev; }
+  .nav .next-btn { grid-area:next; }
+  .nav .youtube-btn { grid-area:youtube; }
+  .nav .lite-btn { grid-area:lite; }
+  .nav .fs-btn { grid-area:full; grid-row:1 / span 2; height:100%; align-self:stretch; }
+  .nav .btn {
+    min-width:0;
+    width:100%;
+    padding:10px 7px;
+    font-size:11px;
+    text-align:center;
+    white-space:nowrap;
+  }
+}
+@media (max-width:380px) {
+  .nav { grid-template-columns:minmax(0,1fr) minmax(0,1fr) 40px; gap:6px; }
+  .nav .btn { font-size:10px; padding-inline:4px; }
+}
