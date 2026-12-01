@@ -10,6 +10,15 @@ const markSeen = id => { try { const s = seenSet(); s.add(id); localStorage.setI
 // Per-device, per-group and per-subject notifications.
 const NOTIFY_VERSION = 'c29notif-v2';
 const areaKey = (g, t) => NOTIFY_VERSION + ':' + encodeURIComponent(g.name) + ':' + encodeURIComponent(t.name);
+const notificationPrefKey = (g, t) => 'c29notify-pref-v1:' + encodeURIComponent(g.name) + ':' + encodeURIComponent(t.name);
+function notificationsMuted(g, t) {
+  try { return localStorage.getItem(notificationPrefKey(g, t)) === '1'; } catch { return false; }
+}
+function setSubjectNotificationsMuted(g, t, muted) {
+  try { localStorage.setItem(notificationPrefKey(g, t), muted ? '1' : '0'); } catch {}
+  const known = (t.classes || []).filter(c => c.video_id).map(c => c.id);
+  writeArea(g, t, { version: 2, known, unread: [] });
+}
 function readArea(g, t) {
   try { return JSON.parse(localStorage.getItem(areaKey(g, t)) || 'null'); } catch { return null; }
 }
@@ -29,11 +38,15 @@ function syncNewClassIds() {
     const current = t.classes.filter(c => c.video_id).map(c => c.id);
     allCurrent.push(...current);
     let state = readArea(g, t);
+    const muted = notificationsMuted(g, t);
     if (!state || state.version !== 2) {
       // Migrate the previous global baseline if available; otherwise quietly baseline this area.
       const known = legacyKnown ? new Set(current.filter(id => legacyKnown.has(id))) : new Set(current);
       const unread = current.filter(id => legacyUnread.has(id) || (legacyKnown && !known.has(id)));
-      state = { version: 2, known: [...known], unread };
+      state = { version: 2, known: current, unread: muted ? [] : unread };
+    } else if (muted) {
+      // Keep the muted subject's baseline current without accumulating unread classes.
+      state = { version: 2, known: current, unread: [] };
     } else {
       const known = new Set(state.known || []);
       const unread = new Set(state.unread || []);
@@ -44,9 +57,26 @@ function syncNewClassIds() {
   }));
   try { localStorage.setItem('c29knownClassIds', JSON.stringify(allCurrent)); } catch {}
 }
-const newCount = (g, t) => (readArea(g, t)?.unread || []).length;
+const newCount = (g, t) => notificationsMuted(g, t) ? 0 : (readArea(g, t)?.unread || []).length;
 function newBadge(count) {
   return count ? `<span class="new-badge" aria-label="${count} new classes">${count > 99 ? '99+' : count}</span>` : '';
+}
+function notificationToggle(g, t, gi, ti) {
+  const muted = notificationsMuted(g, t);
+  return `<button class="notify-toggle" type="button" data-notify-group="${gi}" data-notify-topic="${ti}" aria-pressed="${muted}" title="${muted ? 'Turn on' : 'Turn off'} new class notifications for ${esc(t.name)}"><span class="notify-dot"></span>${muted ? 'Notifications off' : 'Notifications on'}</button>`;
+}
+function bindNotificationToggles() {
+  $app.querySelectorAll('.notify-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const gi = Number(button.dataset.notifyGroup), ti = Number(button.dataset.notifyTopic);
+      const g = lib.groups[gi], t = g?.topics[ti];
+      if (!g || !t) return;
+      setSubjectNotificationsMuted(g, t, !notificationsMuted(g, t));
+      const parts = location.hash.replace('#/', '').replace(/^#/, '').split('/');
+      if (parts[0] === 'g' && parts[2] === 't') subject(gi, ti);
+      else group(gi);
+    });
+  });
 }
 function acknowledgeSubject(g, t) {
   const state = readArea(g, t);
@@ -130,7 +160,8 @@ function row(c, sub, on, seen) {
 function group(gi) {
   const g = lib.groups[gi]; if (!g) return notFound();
   $app.innerHTML = crumbs([['Home', '#/'], [g.name]]) + `<div class="eyebrow">Group</div><h1 style="font-size:clamp(26px,4vw,40px)">${esc(g.name)}</h1><p class="sub">${g.topics.length} subjects</p>
-  <div class="grid">${g.topics.map((t, ti) => `<a class="card" href="#/g/${gi}/t/${ti}"><div class="ico">${esc(t.name.trim().slice(0, 2).toUpperCase())}</div>${newBadge(newCount(g, t))}<h3>${esc(t.name)}</h3><div class="meta"><span class="pill m">${t.videos.length} classes</span>${t.materials.length ? `<span class="pill">${t.materials.length} materials</span>` : ''}${t.last ? `<span class="pill">${fmt(t.last)}</span>` : ''}</div></a>`).join('')}</div>`;
+  <div class="grid">${g.topics.map((t, ti) => `<div class="card subject-card"><a class="subject-card-link" href="#/g/${gi}/t/${ti}"><div class="ico">${esc(t.name.trim().slice(0, 2).toUpperCase())}</div>${newBadge(newCount(g, t))}<h3>${esc(t.name)}</h3><div class="meta"><span class="pill m">${t.videos.length} classes</span>${t.materials.length ? `<span class="pill">${t.materials.length} materials</span>` : ''}${t.last ? `<span class="pill">${fmt(t.last)}</span>` : ''}</div></a>${notificationToggle(g, t, gi, ti)}</div>`).join('')}</div>`;
+  bindNotificationToggles();
 }
 
 function subject(gi, ti) {
@@ -138,8 +169,10 @@ function subject(gi, ti) {
   acknowledgeSubject(g, t);
   const seen = seenSet();
   $app.innerHTML = crumbs([['Home', '#/'], [g.name, '#/g/' + gi], [t.name]]) + `<div class="eyebrow">Subject</div><h1 style="font-size:clamp(26px,4vw,40px)">${esc(t.name)}</h1><p class="sub">${t.videos.length} classes</p>
+  <div class="subject-toolbar">${notificationToggle(g, t, gi, ti)}<span class="preference-note">Saved on this device</span></div>
   <div class="list">${t.videos.map(c => row(c, fmt(c.date), false, seen)).join('') || '<div class="empty">No video classes yet.</div>'}</div>
   ${t.materials.length ? '<h2>Materials</h2>' + t.materials.map(m => (m.resources || []).map(r => `<a class="res" target="_blank" rel="noopener noreferrer" href="${esc(r.url)}">↗ ${esc(isGeneric(m.title) ? (r.label || 'Open') : m.title)}</a>`).join('')).join('') : ''}`;
+  bindNotificationToggles();
 }
 
 const videoTitleCache = new Map();
@@ -194,7 +227,7 @@ function watch(id) {
   <h1 data-video-title-id="${esc(c.video_id || '')}" style="font-size:clamp(22px,3.5vw,32px);letter-spacing:-.5px">${esc(c.label)}</h1>
   <p class="sub">${esc(t.name)} · ${fmt(c.date)}</p>
   ${c.video_id ? `<div class="player" id="class-player"><iframe title="Class video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.video_id)}?rel=0&playsinline=1"></iframe></div>
-  <div class="nav"><a class="btn ${prev ? '' : 'off'}" ${link(prev)}>← Previous</a><a class="btn" target="_blank" rel="noopener" href="${esc(c.url)}">YouTube ↗</a><a class="btn ${next ? '' : 'off'}" ${link(next)}>Next →</a><button class="btn fs-btn" id="class-fullscreen" type="button" aria-label="Enter fullscreen" title="Fullscreen">⛶</button></div>` : ''}
+  <div class="nav"><a class="btn prev-btn ${prev ? '' : 'off'}" ${link(prev)}>← Previous</a><a class="btn youtube-btn" target="_blank" rel="noopener noreferrer" href="${esc(c.url)}">YouTube ↗</a><a class="btn lite-btn" target="_blank" rel="noopener noreferrer" title="Open in LiteTube" href="https://litetube29.vercel.app/?v=${encodeURIComponent(c.video_id)}">LiteTube ↗</a><a class="btn next-btn ${next ? '' : 'off'}" ${link(next)}>Next →</a><button class="btn fs-btn" id="class-fullscreen" type="button" aria-label="Enter fullscreen" title="Fullscreen">⛶</button></div>` : ''}
   ${(c.resources || []).length ? '<h2>Class materials</h2>' + c.resources.map(r => `<a class="res" target="_blank" rel="noopener noreferrer" href="${esc(r.url)}">↗ ${esc(r.label || 'Open')} — ${esc(r.url.replace(/^https?:\/\//, '').slice(0, 60))}</a>`).join('') : ''}
   </div><aside class="side"><div class="eyebrow" style="margin-bottom:10px">${esc(t.name)}</div><div class="list">${t.videos.map(v => row(v, fmt(v.date), v === c, seen)).join('')}</div></aside></div>`;
   const fsButton = $app.querySelector('#class-fullscreen');
