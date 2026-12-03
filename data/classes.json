@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-02T11:17:02.578863+00:00",
+  "updated_at": "2026-12-03T13:36:42.686473+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -553,6 +553,25 @@
           "name": "BANGLA",
           "classes": [
             {
+              "id": "cv--1004201359575-398-_NiZFUjZNoI",
+              "source_key": "-1004201359575:398:_NiZFUjZNoI",
+              "title": "জীবন ও বৃক্ষ- পরিভাষার ব্যাখ্যা",
+              "topic": "BANGLA",
+              "date": "2026-12-02T14:58:59+00:00",
+              "telegram_message_id": 398,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1isqT99U53J-hojTtAZ92phdc-sTI-gxk/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "_NiZFUjZNoI",
+              "url": "https://www.youtube.com/watch?v=_NiZFUjZNoI",
+              "duration_attempts": 1,
+              "duration_seconds": 5053,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004201359575-387-SXSJAsZeF3o",
               "source_key": "-1004201359575:387:SXSJAsZeF3o",
               "title": "রেইনকোট",
@@ -980,6 +999,20 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1004201359575-399-fSdNwYPEoBs",
+              "source_key": "-1004201359575:399:fSdNwYPEoBs",
+              "title": "Unit: 12",
+              "topic": "ENGLISH",
+              "date": "2026-12-02T18:07:56+00:00",
+              "telegram_message_id": 399,
+              "resources": [],
+              "video_id": "fSdNwYPEoBs",
+              "url": "https://www.youtube.com/watch?v=fSdNwYPEoBs",
+              "duration_attempts": 1,
+              "duration_seconds": 8478,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-396-1XM2uaKZlW4",
               "source_key": "-1004201359575:396:1XM2uaKZlW4",
