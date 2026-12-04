@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-04T08:23:33.698872+00:00",
+  "updated_at": "2026-12-04T17:23:17.391165+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-147-zg6qI75LWUw",
+              "source_key": "-1003984486117:147:zg6qI75LWUw",
+              "title": "পদ্না বিলাসী",
+              "topic": "BANGLA",
+              "date": "2026-12-04T15:58:19+00:00",
+              "telegram_message_id": 147,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1aDwyymV-gEdDJr7mWVHpei_kwPa5i-Aq/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "zg6qI75LWUw",
+              "url": "https://www.youtube.com/watch?v=zg6qI75LWUw",
+              "duration_attempts": 1,
+              "duration_seconds": 4095,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-142-yXYran0w8VU",
               "source_key": "-1003984486117:142:yXYran0w8VU",
@@ -218,6 +237,44 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1003984486117-149-qXe0OECIEyM",
+              "source_key": "-1003984486117:149:qXe0OECIEyM",
+              "title": "Topic: Punctuation",
+              "topic": "ENGLISH",
+              "date": "2026-12-04T16:10:07+00:00",
+              "telegram_message_id": 149,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/19EMfnPymKjZc192ozpEq5nzU3FLYKRq0/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "qXe0OECIEyM",
+              "url": "https://www.youtube.com/watch?v=qXe0OECIEyM",
+              "duration_attempts": 1,
+              "duration_seconds": 8125,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-148-z4fPZdW5iI4",
+              "source_key": "-1003984486117:148:z4fPZdW5iI4",
+              "title": "Writing",
+              "topic": "ENGLISH",
+              "date": "2026-12-04T16:10:07+00:00",
+              "telegram_message_id": 148,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1wa0ilm38hG-INtrap0t7b79HxsCYXaNJ/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "z4fPZdW5iI4",
+              "url": "https://www.youtube.com/watch?v=z4fPZdW5iI4",
+              "duration_attempts": 1,
+              "duration_seconds": 8391,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-143-wnjJl1DhYaQ",
               "source_key": "-1003984486117:143:wnjJl1DhYaQ",
