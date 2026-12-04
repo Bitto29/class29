@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-03T13:36:42.686473+00:00",
+  "updated_at": "2026-12-04T08:23:33.698872+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -552,6 +552,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-400-wifmgTpbsq4",
+              "source_key": "-1004201359575:400:wifmgTpbsq4",
+              "title": "উচ্চারণ",
+              "topic": "BANGLA",
+              "date": "2026-12-04T05:29:47+00:00",
+              "telegram_message_id": 400,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1Oz61Dymf4fxjIjGU3iB6bBDfChMgkWMa/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "wifmgTpbsq4",
+              "url": "https://www.youtube.com/watch?v=wifmgTpbsq4",
+              "duration_attempts": 1,
+              "duration_seconds": 4436,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-398-_NiZFUjZNoI",
               "source_key": "-1004201359575:398:_NiZFUjZNoI",
@@ -15758,6 +15777,25 @@
           "name": "BIOLOGY",
           "classes": [
             {
+              "id": "cv--1004422905051-965-nkIMVu2Y318",
+              "source_key": "-1004422905051:965:nkIMVu2Y318",
+              "title": "Regular Live Class Biology-03",
+              "topic": "BIOLOGY",
+              "date": "2026-12-04T04:54:34+00:00",
+              "telegram_message_id": 965,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "nkIMVu2Y318",
+              "url": "https://www.youtube.com/watch?v=nkIMVu2Y318",
+              "duration_attempts": 1,
+              "duration_seconds": 8560,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-949-vTZwE2ncKJo",
               "source_key": "-1004422905051:949:vTZwE2ncKJo",
               "title": "Regular Live Class Biology-02",
@@ -15800,6 +15838,25 @@
         {
           "name": "CHEMISTRY",
           "classes": [
+            {
+              "id": "cv--1004422905051-963-QHrvuWYpiPo",
+              "source_key": "-1004422905051:963:QHrvuWYpiPo",
+              "title": "Regular Live Class Chemistry-02",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-04T04:51:42+00:00",
+              "telegram_message_id": 963,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "QHrvuWYpiPo",
+              "url": "https://www.youtube.com/watch?v=QHrvuWYpiPo",
+              "duration_attempts": 1,
+              "duration_seconds": 9089,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004422905051-906-IjrgHPJudZk",
               "source_key": "-1004422905051:906:IjrgHPJudZk",
@@ -16514,6 +16571,44 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-967-db3EcOk1bQ8",
+              "source_key": "-1004422905051:967:db3EcOk1bQ8",
+              "title": "Regular Live Class H.Math-24",
+              "topic": "MATH",
+              "date": "2026-12-04T04:57:02+00:00",
+              "telegram_message_id": 967,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "db3EcOk1bQ8",
+              "url": "https://www.youtube.com/watch?v=db3EcOk1bQ8",
+              "duration_attempts": 1,
+              "duration_seconds": 11680,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-966-uV3GZfDGVnQ",
+              "source_key": "-1004422905051:966:uV3GZfDGVnQ",
+              "title": "Regular Live Class H.Math-23",
+              "topic": "MATH",
+              "date": "2026-12-04T04:56:42+00:00",
+              "telegram_message_id": 966,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "uV3GZfDGVnQ",
+              "url": "https://www.youtube.com/watch?v=uV3GZfDGVnQ",
+              "duration_attempts": 1,
+              "duration_seconds": 10493,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-950-qhlkkrhoFoQ",
               "source_key": "-1004422905051:950:qhlkkrhoFoQ",
               "title": "Regular Live Class H.Math-02",
@@ -16603,6 +16698,44 @@
         {
           "name": "PHYSICS",
           "classes": [
+            {
+              "id": "cv--1004422905051-964-ydygDFZDtgY",
+              "source_key": "-1004422905051:964:ydygDFZDtgY",
+              "title": "Regular Live Class Physics-03",
+              "topic": "PHYSICS",
+              "date": "2026-12-04T04:53:05+00:00",
+              "telegram_message_id": 964,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "ydygDFZDtgY",
+              "url": "https://www.youtube.com/watch?v=ydygDFZDtgY",
+              "duration_attempts": 1,
+              "duration_seconds": 8707,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-962-hkjRPl9dGdA",
+              "source_key": "-1004422905051:962:hkjRPl9dGdA",
+              "title": "Regular Live Class Physics-02",
+              "topic": "PHYSICS",
+              "date": "2026-12-04T04:50:14+00:00",
+              "telegram_message_id": 962,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "hkjRPl9dGdA",
+              "url": "https://www.youtube.com/watch?v=hkjRPl9dGdA",
+              "duration_attempts": 1,
+              "duration_seconds": 8279,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004422905051-938-4wyUNMpuc28",
               "source_key": "-1004422905051:938:4wyUNMpuc28",
