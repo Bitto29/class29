@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-04T17:23:17.391165+00:00",
+  "updated_at": "2026-12-05T23:19:38.793964+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -466,6 +466,34 @@
           "name": "ICT",
           "classes": [
             {
+              "id": "cv--1003984486117-156-9VtzIrox5IY",
+              "source_key": "-1003984486117:156:9VtzIrox5IY",
+              "title": "ওয়েব ডিজাইন পরিচিতি এবং HTML পর্ব-০২",
+              "topic": "ICT",
+              "date": "2026-12-05T17:25:46+00:00",
+              "telegram_message_id": 156,
+              "resources": [],
+              "video_id": "9VtzIrox5IY",
+              "url": "https://www.youtube.com/watch?v=9VtzIrox5IY",
+              "duration_attempts": 1,
+              "duration_seconds": 8416,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-155-NwIGaBj_6G4",
+              "source_key": "-1003984486117:155:NwIGaBj_6G4",
+              "title": "ওয়েব ডিজাইন পরিচিতি এবং HTML পর্ব-০১",
+              "topic": "ICT",
+              "date": "2026-12-05T17:25:46+00:00",
+              "telegram_message_id": 155,
+              "resources": [],
+              "video_id": "NwIGaBj_6G4",
+              "url": "https://www.youtube.com/watch?v=NwIGaBj_6G4",
+              "duration_attempts": 1,
+              "duration_seconds": 7066,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1003984486117-131-pHSyyAtl2SY",
               "source_key": "-1003984486117:131:pHSyyAtl2SY",
               "title": "ডিজিটাল ডিভাইস (পর্ব -০৩)",
@@ -609,6 +637,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-402-E2yE1WGngmY",
+              "source_key": "-1004201359575:402:E2yE1WGngmY",
+              "title": "অর্ধাঙ্গী",
+              "topic": "BANGLA",
+              "date": "2026-12-05T17:20:22+00:00",
+              "telegram_message_id": 402,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1ndendeqbGVHt0EomPrl6SZqD-Sf2Xayg/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "E2yE1WGngmY",
+              "url": "https://www.youtube.com/watch?v=E2yE1WGngmY",
+              "duration_attempts": 1,
+              "duration_seconds": 6515,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-400-wifmgTpbsq4",
               "source_key": "-1004201359575:400:wifmgTpbsq4",
