@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T13:19:21.171356+00:00",
+  "updated_at": "2026-12-06T21:23:42.424036+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -638,6 +638,20 @@
           "name": "BANGLA",
           "classes": [
             {
+              "id": "cv--1004201359575-404-RzU3nmRD77o",
+              "source_key": "-1004201359575:404:RzU3nmRD77o",
+              "title": "বাক্য রূপান্তর",
+              "topic": "BANGLA",
+              "date": "2026-12-06T18:36:08+00:00",
+              "telegram_message_id": 404,
+              "resources": [],
+              "video_id": "RzU3nmRD77o",
+              "url": "https://www.youtube.com/watch?v=RzU3nmRD77o",
+              "duration_attempts": 1,
+              "duration_seconds": 5221,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004201359575-402-E2yE1WGngmY",
               "source_key": "-1004201359575:402:E2yE1WGngmY",
               "title": "অর্ধাঙ্গী",
@@ -1122,6 +1136,20 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1004201359575-405-WAGc7pbb1Xc",
+              "source_key": "-1004201359575:405:WAGc7pbb1Xc",
+              "title": "Unit: 11 - Peace and Conflict",
+              "topic": "ENGLISH",
+              "date": "2026-12-06T18:36:17+00:00",
+              "telegram_message_id": 405,
+              "resources": [],
+              "video_id": "WAGc7pbb1Xc",
+              "url": "https://www.youtube.com/watch?v=WAGc7pbb1Xc",
+              "duration_attempts": 1,
+              "duration_seconds": 8860,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-403-qi1W84P_uRw",
               "source_key": "-1004201359575:403:qi1W84P_uRw",
