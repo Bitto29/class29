@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T23:19:38.793964+00:00",
+  "updated_at": "2026-12-06T13:19:21.171356+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1122,6 +1122,25 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1004201359575-403-qi1W84P_uRw",
+              "source_key": "-1004201359575:403:qi1W84P_uRw",
+              "title": "Completing Story & Graphs & Charts",
+              "topic": "ENGLISH",
+              "date": "2026-12-06T04:43:57+00:00",
+              "telegram_message_id": 403,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1W35NCquJcwFZXCb4SB4vntw18D5utNCf/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "qi1W84P_uRw",
+              "url": "https://www.youtube.com/watch?v=qi1W84P_uRw",
+              "duration_attempts": 1,
+              "duration_seconds": 6424,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-399-fSdNwYPEoBs",
               "source_key": "-1004201359575:399:fSdNwYPEoBs",
