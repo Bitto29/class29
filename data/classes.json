@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T02:31:42.083009+00:00",
+  "updated_at": "2026-12-08T13:39:24.594405+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -237,6 +237,20 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1003984486117-165-PrwwQcgEbeU",
+              "source_key": "-1003984486117:165:PrwwQcgEbeU",
+              "title": "Myths of Bengal; Icarus; The Legend of Gazi; Khona",
+              "topic": "ENGLISH",
+              "date": "2026-12-08T05:06:44+00:00",
+              "telegram_message_id": 165,
+              "resources": [],
+              "video_id": "PrwwQcgEbeU",
+              "url": "https://www.youtube.com/watch?v=PrwwQcgEbeU",
+              "duration_attempts": 1,
+              "duration_seconds": 10091,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-159-zIWpty6ItGM",
               "source_key": "-1003984486117:159:zIWpty6ItGM",
@@ -1213,6 +1227,25 @@
           "name": "ENGLISH",
           "classes": [
             {
+              "id": "cv--1004201359575-407-5osLDXJMK9E",
+              "source_key": "-1004201359575:407:5osLDXJMK9E",
+              "title": "Composition & Punctuation Marks",
+              "topic": "ENGLISH",
+              "date": "2026-12-08T03:42:59+00:00",
+              "telegram_message_id": 407,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1amIiAlHNMBvOoibfmuf1QeS8wwStj2E3/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "5osLDXJMK9E",
+              "url": "https://www.youtube.com/watch?v=5osLDXJMK9E",
+              "duration_attempts": 1,
+              "duration_seconds": 8920,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004201359575-405-WAGc7pbb1Xc",
               "source_key": "-1004201359575:405:WAGc7pbb1Xc",
               "title": "Unit: 11 - Peace and Conflict",
@@ -1953,6 +1986,115 @@
           ]
         },
         {
+          "name": "FRB COMPACT SERIES",
+          "classes": [
+            {
+              "id": "cv--1004201359575-411-links",
+              "source_key": "-1004201359575:411:links",
+              "title": "লেখক : ACS",
+              "topic": "FRB COMPACT SERIES",
+              "date": "2026-12-08T06:18:08+00:00",
+              "telegram_message_id": 411,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1SkrbUANXTkvzqpme6C8wGxzI5sZSs1Z1/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1iYFsjGkAW4YyGIYd8x05uQcf1ode6c_t/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1e64GwsJMWX5yFCznfnUBp_d2d8bGEM76/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1Knx-bTKaImkief11GyLLUmOGT_7nKkJJ/view",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1KNMm9Ic3CSoDlu2DNnDssOz57KvqRN3b/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/143luNosksvDvUkwYdqwjXibgAuOmk6B4/view",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1tJZjP_bDa3Xm0yw0QETURZolJDKkON8i/view",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1bjzrll2BYgC3WmA05VaXlxour8YlhqVD/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1mbacmwNbQpMNmjxrxDu4AmPXMw3kN-qC/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://t.me/AcscompactbookFrb27",
+                  "label": "t.me"
+                }
+              ]
+            },
+            {
+              "id": "cv--1004201359575-410-links",
+              "source_key": "-1004201359575:410:links",
+              "title": "ACS HSC Compact Book",
+              "topic": "FRB COMPACT SERIES",
+              "date": "2026-12-08T06:18:08+00:00",
+              "telegram_message_id": 410,
+              "resources": [
+                {
+                  "url": "https://t.me/Admission_Stuffs/2616",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2769",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2661",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2793",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2747",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2632",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2782",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2680",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Admission_Stuffs/2807",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Acsfrb26compactbook/18",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/Acsfrb26compactbook/19",
+                  "label": "t.me"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "name": "General",
           "classes": [
             {
@@ -2080,6 +2222,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-408-c_6b8GwxI5I",
+              "source_key": "-1004201359575:408:c_6b8GwxI5I",
+              "title": "Programming Language (প্রোগ্রামিং ভাষা ) -05",
+              "topic": "ICT",
+              "date": "2026-12-08T04:33:59+00:00",
+              "telegram_message_id": 408,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1Jpws4MDzh5Ai0Q12DeqBikRrWK8IXZmw/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "c_6b8GwxI5I",
+              "url": "https://www.youtube.com/watch?v=c_6b8GwxI5I",
+              "duration_attempts": 1,
+              "duration_seconds": 9959,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-397-b4hZNLYMEVk",
               "source_key": "-1004201359575:397:b4hZNLYMEVk",
@@ -17085,7 +17246,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 2
+              "duration_attempts": 3
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
