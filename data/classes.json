@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T12:23:23.950648+00:00",
+  "updated_at": "2026-12-08T02:31:42.083009+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1955,6 +1955,56 @@
         {
           "name": "General",
           "classes": [
+            {
+              "id": "cv--1004201359575-406-links",
+              "source_key": "-1004201359575:406:links",
+              "title": "লেখক : ACS",
+              "topic": "General",
+              "date": "2026-12-07T16:49:17+00:00",
+              "telegram_message_id": 406,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1SkrbUANXTkvzqpme6C8wGxzI5sZSs1Z1/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1iYFsjGkAW4YyGIYd8x05uQcf1ode6c_t/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1e64GwsJMWX5yFCznfnUBp_d2d8bGEM76/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1Knx-bTKaImkief11GyLLUmOGT_7nKkJJ/view",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1KNMm9Ic3CSoDlu2DNnDssOz57KvqRN3b/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/143luNosksvDvUkwYdqwjXibgAuOmk6B4/view",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1tJZjP_bDa3Xm0yw0QETURZolJDKkON8i/view",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1bjzrll2BYgC3WmA05VaXlxour8YlhqVD/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://drive.google.com/file/d/1mbacmwNbQpMNmjxrxDu4AmPXMw3kN-qC/view?usp=drivesdk",
+                  "label": "Google Drive"
+                },
+                {
+                  "url": "https://t.me/AcscompactbookFrb27",
+                  "label": "t.me"
+                }
+              ]
+            },
             {
               "id": "cv--1004201359575-336-Is0Q8N89j6c",
               "source_key": "-1004201359575:336:Is0Q8N89j6c",
@@ -17035,7 +17085,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 1
+              "duration_attempts": 2
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
