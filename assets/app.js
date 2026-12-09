@@ -99,8 +99,8 @@ function rankGroup(name) {
 
 function chapterLecture(title) {
   const text = String(title || '').normalize('NFKC').toUpperCase();
-  const chapter = text.match(/\\bCHAPTER\\s*[-:#.]?\\s*0*(\\d+)\\b/i);
-  const lecture = text.match(/\\bLECTURE\\s*[-:#.]?\\s*0*(\\d+)\\b/i);
+  const chapter = text.match(/\bCHAPTER\s*[-:#.]?\s*0*(\d+)\b/i);
+  const lecture = text.match(/\bLECTURE\s*[-:#.]?\s*0*(\d+)\b/i);
   return {
     chapter: chapter ? Number(chapter[1]) : null,
     lecture: lecture ? Number(lecture[1]) : null
