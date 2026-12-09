@@ -97,13 +97,48 @@ function rankGroup(name) {
   return i < 0 ? order.length : i;
 }
 
+function chapterLecture(title) {
+  const text = String(title || '').normalize('NFKC').toUpperCase();
+  const chapter = text.match(/\\bCHAPTER\\s*[-:#.]?\\s*0*(\\d+)\\b/i);
+  const lecture = text.match(/\\bLECTURE\\s*[-:#.]?\\s*0*(\\d+)\\b/i);
+  return {
+    chapter: chapter ? Number(chapter[1]) : null,
+    lecture: lecture ? Number(lecture[1]) : null
+  };
+}
+
+function compareVideoOrder(a, b) {
+  const ac = a.chapterNumber, bc = b.chapterNumber;
+  if (ac != null && bc != null) {
+    if (ac !== bc) return ac - bc;
+    const al = a.lectureNumber ?? 0, bl = b.lectureNumber ?? 0;
+    if (al !== bl) return al - bl;
+    return byTime(a, b);
+  }
+  if (ac != null) return -1;
+  if (bc != null) return 1;
+  return byTime(a, b);
+}
+
 function prepare() {
   byId = {}; freq = {};
   lib.groups.forEach(g => g.topics.forEach(t => t.classes.forEach(c => freq[c.title] = (freq[c.title] || 0) + 1)));
   lib.groups.forEach((g, gi) => g.topics.forEach((t, ti) => {
     t.videos = t.classes.filter(c => c.video_id).sort(byTime);
     t.materials = t.classes.filter(c => !c.video_id && (c.resources || []).length && !isGeneric(c.title) || (!c.video_id && /INDEX/i.test(c.title)));
-    t.videos.forEach((c, i) => { c.n = i + 1; c.label = 'CHAPTER ' + pad(i + 1); });
+    t.videos.forEach(c => {
+      const parsed = chapterLecture(c.youtubeTitle || c.title);
+      c.chapterNumber = parsed.chapter;
+      c.lectureNumber = parsed.lecture;
+    });
+    t.videos.sort(compareVideoOrder);
+    t.videos.forEach((c, i) => {
+      c.n = i + 1;
+      c.label = c.chapterNumber != null
+        ? 'CHAPTER ' + pad(c.chapterNumber) + (c.lectureNumber != null ? ' · LECTURE ' + pad(c.lectureNumber) : '')
+        : 'CHAPTER ' + pad(i + 1);
+      c.displayTitle = c.youtubeTitle || c.title || c.label;
+    });
     t.classes.forEach(c => { c.label = c.label || c.title; byId[c.id] = { c, g, t, gi, ti }; });
     t.last = t.videos.length ? t.videos[t.videos.length - 1].date : '';
   }));
@@ -207,15 +242,16 @@ async function getYouTubeTitle(videoId) {
   }
 }
 async function resolveYouTubeTitles(videos) {
-  await Promise.all((videos || []).map(async video => {
-    if (!video.video_id) return;
-    const title = await getYouTubeTitle(video.video_id);
-    if (!title) return;
-    video.label = title;
-    document.querySelectorAll('[data-video-title-id="' + CSS.escape(video.video_id) + '"]').forEach(node => {
-      node.textContent = title;
-    });
-  }));
+  const queue = (videos || []).filter(video => video.video_id);
+  let cursor = 0;
+  const workers = Array.from({ length: 4 }, async () => {
+    while (cursor < queue.length) {
+      const video = queue[cursor++];
+      const title = await getYouTubeTitle(video.video_id);
+      if (title) video.youtubeTitle = title;
+    }
+  });
+  await Promise.all(workers);
 }
 
 function watch(id) {
@@ -224,7 +260,7 @@ function watch(id) {
   if (c.video_id) markSeen(c.id);
   const link = k => k ? `href="#/c/${encodeURIComponent(k.id)}"` : '';
   $app.innerHTML = crumbs([['Home', '#/'], [g.name, '#/g/' + gi], [t.name, `#/g/${gi}/t/${ti}`], [c.label]]) + `<div class="watch"><div>
-  <h1 data-video-title-id="${esc(c.video_id || '')}" style="font-size:clamp(22px,3.5vw,32px);letter-spacing:-.5px">${esc(c.label)}</h1>
+  <h1 data-video-title-id="${esc(c.video_id || '')}" style="font-size:clamp(22px,3.5vw,32px);letter-spacing:-.5px">${esc(c.displayTitle || c.label)}</h1>
   <p class="sub">${esc(t.name)} · ${fmt(c.date)}</p>
   ${c.video_id ? `<div class="player" id="class-player"><iframe title="Class video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(c.video_id)}?rel=0&playsinline=1"></iframe></div>
   <div class="nav"><a class="btn prev-btn ${prev ? '' : 'off'}" ${link(prev)}>← Previous</a><a class="btn youtube-btn" target="_blank" rel="noopener noreferrer" href="${esc(c.url)}">YouTube ↗</a><a class="btn lite-btn" target="_blank" rel="noopener noreferrer" title="Open in LiteTube" href="https://litetube29.vercel.app/?v=${encodeURIComponent(c.video_id)}">LiteTube ↗</a><a class="btn next-btn ${next ? '' : 'off'}" ${link(next)}>Next →</a><button class="btn fs-btn" id="class-fullscreen" type="button" aria-label="Enter fullscreen" title="Fullscreen">⛶</button></div>` : ''}
@@ -256,7 +292,7 @@ function watch(id) {
       console.warn('Fullscreen could not be started:', error);
     }
   });
-  document.title = c.label + ' · Class 29';
+  document.title = (c.displayTitle || c.label) + ' · Class 29';
 }
 
 const notFound = () => { $app.innerHTML = '<div class="empty">Not found. <a class="btn" href="#/">Go home</a></div>'; };
@@ -281,6 +317,10 @@ function route() {
     syncNewClassIds();
     document.getElementById('updated').textContent = lib.updated_at ? 'Updated ' + fmt(lib.updated_at) : '';
     addEventListener('hashchange', route); route();
+    resolveYouTubeTitles(lib.groups.flatMap(g => g.topics.flatMap(t => t.classes))).then(() => {
+      prepare();
+      route();
+    });
     // Check the published library periodically so an open tab can discover newly synced lessons.
     let lastLibraryVersion = lib.updated_at || '';
     const refreshLibrary = async () => {
@@ -297,6 +337,10 @@ function route() {
         lastLibraryVersion = lib.updated_at || '';
         document.getElementById('updated').textContent = lib.updated_at ? 'Updated ' + fmt(lib.updated_at) : '';
         route();
+        resolveYouTubeTitles(lib.groups.flatMap(g => g.topics.flatMap(t => t.classes))).then(() => {
+          prepare();
+          route();
+        });
       } catch (error) { console.warn('Library refresh failed', error); }
     };
     setInterval(refreshLibrary, 60000);
