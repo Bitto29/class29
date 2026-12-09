@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-09T00:23:09.380212+00:00",
+  "updated_at": "2026-12-09T11:57:01.835589+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -237,6 +237,20 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1003984486117-166-21Z1I3PJgwc",
+              "source_key": "-1003984486117:166:21Z1I3PJgwc",
+              "title": "July Uprising: A Transformative Movement; Transformative Speeches",
+              "topic": "ENGLISH",
+              "date": "2026-12-09T04:56:28+00:00",
+              "telegram_message_id": 166,
+              "resources": [],
+              "video_id": "21Z1I3PJgwc",
+              "url": "https://www.youtube.com/watch?v=21Z1I3PJgwc",
+              "duration_attempts": 1,
+              "duration_seconds": 9050,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-165-PrwwQcgEbeU",
               "source_key": "-1003984486117:165:PrwwQcgEbeU",
@@ -16338,6 +16352,20 @@
           "name": "BIOLOGY",
           "classes": [
             {
+              "id": "cv--1004422905051-986-7l1mdVnSMTw",
+              "source_key": "-1004422905051:986:7l1mdVnSMTw",
+              "title": "https://youtu.be/7l1mdVnSMTw?si=6npgcHcWRNy1kyXo",
+              "topic": "BIOLOGY",
+              "date": "2026-12-09T03:24:49+00:00",
+              "telegram_message_id": 986,
+              "resources": [],
+              "video_id": "7l1mdVnSMTw",
+              "url": "https://www.youtube.com/watch?v=7l1mdVnSMTw",
+              "duration_attempts": 1,
+              "duration_seconds": 7791,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-979-VvC2RfjfOvo",
               "source_key": "-1004422905051:979:VvC2RfjfOvo",
               "title": "Regular Live Class Biology-04",
@@ -16418,6 +16446,20 @@
         {
           "name": "CHEMISTRY",
           "classes": [
+            {
+              "id": "cv--1004422905051-985-hOnl2wLcBP0",
+              "source_key": "-1004422905051:985:hOnl2wLcBP0",
+              "title": "https://www.youtube.com/live/hOnl2wLcBP0?si=RfJKVB-Ytq2GED4L",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-09T03:24:22+00:00",
+              "telegram_message_id": 985,
+              "resources": [],
+              "video_id": "hOnl2wLcBP0",
+              "url": "https://www.youtube.com/watch?v=hOnl2wLcBP0",
+              "duration_attempts": 1,
+              "duration_seconds": 8569,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004422905051-977-1BzoT46RvMA",
               "source_key": "-1004422905051:977:1BzoT46RvMA",
@@ -17189,6 +17231,20 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-987-avNoDzONjxc",
+              "source_key": "-1004422905051:987:avNoDzONjxc",
+              "title": "https://www.youtube.com/live/avNoDzONjxc?si=QG8RvXVO5Etrk9gD",
+              "topic": "MATH",
+              "date": "2026-12-09T03:25:23+00:00",
+              "telegram_message_id": 987,
+              "resources": [],
+              "video_id": "avNoDzONjxc",
+              "url": "https://www.youtube.com/watch?v=avNoDzONjxc",
+              "duration_attempts": 1,
+              "duration_seconds": 7657,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-978-JTAlE95-jOk",
               "source_key": "-1004422905051:978:JTAlE95-jOk",
               "title": "Regular Live Class H.Math-03",
@@ -17336,6 +17392,20 @@
           "name": "PHYSICS",
           "classes": [
             {
+              "id": "cv--1004422905051-988-ivO2zqXMuJc",
+              "source_key": "-1004422905051:988:ivO2zqXMuJc",
+              "title": "https://www.youtube.com/live/ivO2zqXMuJc?si=Z2_B9NHL3RPoQsaH",
+              "topic": "PHYSICS",
+              "date": "2026-12-09T03:25:30+00:00",
+              "telegram_message_id": 988,
+              "resources": [],
+              "video_id": "ivO2zqXMuJc",
+              "url": "https://www.youtube.com/watch?v=ivO2zqXMuJc",
+              "duration_attempts": 1,
+              "duration_seconds": 7390,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-980-cYMbaRhBNOw",
               "source_key": "-1004422905051:980:cYMbaRhBNOw",
               "title": "Regular Live Class Physics-05",
@@ -17369,7 +17439,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 4
+              "duration_attempts": 5
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
