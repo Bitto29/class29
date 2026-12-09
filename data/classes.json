@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T13:39:24.594405+00:00",
+  "updated_at": "2026-12-09T00:23:09.380212+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1227,6 +1227,58 @@
           "name": "ENGLISH",
           "classes": [
             {
+              "id": "cv--1004201359575-427-05wSnNFTrUI",
+              "source_key": "-1004201359575:427:05wSnNFTrUI",
+              "title": "Poem appreciation, E-mail",
+              "topic": "ENGLISH",
+              "date": "2026-12-08T17:39:36+00:00",
+              "telegram_message_id": 427,
+              "resources": [],
+              "video_id": "05wSnNFTrUI",
+              "url": "https://www.youtube.com/watch?v=05wSnNFTrUI",
+              "duration_attempts": 1,
+              "duration_seconds": 7490,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-415-abuzBlzDGgo",
+              "source_key": "-1004201359575:415:abuzBlzDGgo",
+              "title": "Modifiers",
+              "topic": "ENGLISH",
+              "date": "2026-12-08T15:54:20+00:00",
+              "telegram_message_id": 415,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1y7YP3kSV1XNmfmYEXCXPNVRoEtxmxzH8/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "abuzBlzDGgo",
+              "url": "https://www.youtube.com/watch?v=abuzBlzDGgo",
+              "duration_attempts": 1,
+              "duration_seconds": 11272,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-412-s3pitX3nm48",
+              "source_key": "-1004201359575:412:s3pitX3nm48",
+              "title": "Unit: 7 Youthful Achievers",
+              "topic": "ENGLISH",
+              "date": "2026-12-08T15:49:18+00:00",
+              "telegram_message_id": 412,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1ah9YMVawTB39i45S214mSPLrjB8-pPtq/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "s3pitX3nm48",
+              "url": "https://www.youtube.com/watch?v=s3pitX3nm48",
+              "duration_attempts": 1,
+              "duration_seconds": 7707,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004201359575-407-5osLDXJMK9E",
               "source_key": "-1004201359575:407:5osLDXJMK9E",
               "title": "Composition & Punctuation Marks",
@@ -2222,6 +2274,77 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-426-92_4nV-WhlY",
+              "source_key": "-1004201359575:426:92_4nV-WhlY",
+              "title": "Number Systems and Digital Devices (সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস)- 03",
+              "topic": "ICT",
+              "date": "2026-12-08T16:28:49+00:00",
+              "telegram_message_id": 426,
+              "resources": [],
+              "video_id": "92_4nV-WhlY",
+              "url": "https://www.youtube.com/watch?v=92_4nV-WhlY",
+              "duration_attempts": 1,
+              "duration_seconds": 8310,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-425-yDob4g2hT8o",
+              "source_key": "-1004201359575:425:yDob4g2hT8o",
+              "title": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস -02",
+              "topic": "ICT",
+              "date": "2026-12-08T16:07:07+00:00",
+              "telegram_message_id": 425,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1K4rrl_QEeCCK2e119XIj9bi95lKoA9_K/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "yDob4g2hT8o",
+              "url": "https://www.youtube.com/watch?v=yDob4g2hT8o",
+              "duration_attempts": 1,
+              "duration_seconds": 11220,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-424-S3U6TXYb59s",
+              "source_key": "-1004201359575:424:S3U6TXYb59s",
+              "title": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস - 1.2",
+              "topic": "ICT",
+              "date": "2026-12-08T16:06:54+00:00",
+              "telegram_message_id": 424,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1x6DMA13AoKCPbvA1Wxq4oBHsU3SaFKsz/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "S3U6TXYb59s",
+              "url": "https://www.youtube.com/watch?v=S3U6TXYb59s",
+              "duration_attempts": 1,
+              "duration_seconds": 1989,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-423-0ytnhwSc6t8",
+              "source_key": "-1004201359575:423:0ytnhwSc6t8",
+              "title": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস - 1.1",
+              "topic": "ICT",
+              "date": "2026-12-08T16:06:54+00:00",
+              "telegram_message_id": 423,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1x6DMA13AoKCPbvA1Wxq4oBHsU3SaFKsz/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "0ytnhwSc6t8",
+              "url": "https://www.youtube.com/watch?v=0ytnhwSc6t8",
+              "duration_attempts": 1,
+              "duration_seconds": 5368,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-408-c_6b8GwxI5I",
               "source_key": "-1004201359575:408:c_6b8GwxI5I",
@@ -17246,7 +17369,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 3
+              "duration_attempts": 4
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
