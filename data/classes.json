@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T02:54:14.210922+00:00",
+  "updated_at": "2026-12-10T17:58:26.823754+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -741,6 +741,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-428-0rsYO0yliBE",
+              "source_key": "-1004201359575:428:0rsYO0yliBE",
+              "title": "লালসালু",
+              "topic": "BANGLA",
+              "date": "2026-12-10T09:09:45+00:00",
+              "telegram_message_id": 428,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1X02fm4fIyGhOpHYEW5AbZa4qVnP_COhR/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "0rsYO0yliBE",
+              "url": "https://www.youtube.com/watch?v=0rsYO0yliBE",
+              "duration_attempts": 1,
+              "duration_seconds": 5447,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-404-RzU3nmRD77o",
               "source_key": "-1004201359575:404:RzU3nmRD77o",
@@ -2288,6 +2307,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-429-razTg7SmVPM",
+              "source_key": "-1004201359575:429:razTg7SmVPM",
+              "title": "Communication Systems and Networking (কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং) -01",
+              "topic": "ICT",
+              "date": "2026-12-10T09:10:06+00:00",
+              "telegram_message_id": 429,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1IqOMiXkwylGa31k5SEggMvJ5cWUUpuYq/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "razTg7SmVPM",
+              "url": "https://www.youtube.com/watch?v=razTg7SmVPM",
+              "duration_attempts": 1,
+              "duration_seconds": 8271,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-426-92_4nV-WhlY",
               "source_key": "-1004201359575:426:92_4nV-WhlY",
@@ -17231,6 +17269,20 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-993-PzolX0hit7s",
+              "source_key": "-1004422905051:993:PzolX0hit7s",
+              "title": "https://www.youtube.com/live/PzolX0hit7s?si=OTUuv9hxhKK5cyOo",
+              "topic": "MATH",
+              "date": "2026-12-10T03:26:09+00:00",
+              "telegram_message_id": 993,
+              "resources": [],
+              "video_id": "PzolX0hit7s",
+              "url": "https://www.youtube.com/watch?v=PzolX0hit7s",
+              "duration_attempts": 1,
+              "duration_seconds": 11328,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-987-avNoDzONjxc",
               "source_key": "-1004422905051:987:avNoDzONjxc",
               "title": "https://www.youtube.com/live/avNoDzONjxc?si=QG8RvXVO5Etrk9gD",
@@ -17392,6 +17444,20 @@
           "name": "PHYSICS",
           "classes": [
             {
+              "id": "cv--1004422905051-992-J3ruPVyQL1c",
+              "source_key": "-1004422905051:992:J3ruPVyQL1c",
+              "title": "https://www.youtube.com/live/J3ruPVyQL1c?si=-33neGdtYQuNVkbI",
+              "topic": "PHYSICS",
+              "date": "2026-12-10T03:26:04+00:00",
+              "telegram_message_id": 992,
+              "resources": [],
+              "video_id": "J3ruPVyQL1c",
+              "url": "https://www.youtube.com/watch?v=J3ruPVyQL1c",
+              "duration_attempts": 1,
+              "duration_seconds": 7391,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-988-ivO2zqXMuJc",
               "source_key": "-1004422905051:988:ivO2zqXMuJc",
               "title": "https://www.youtube.com/live/ivO2zqXMuJc?si=Z2_B9NHL3RPoQsaH",
@@ -17439,7 +17505,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 6
+              "duration_attempts": 7
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
