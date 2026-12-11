@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T17:58:26.823754+00:00",
+  "updated_at": "2026-12-11T09:08:36.186789+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -16390,6 +16390,20 @@
           "name": "BIOLOGY",
           "classes": [
             {
+              "id": "cv--1004422905051-998-bQP9iLJHV-Y",
+              "source_key": "-1004422905051:998:bQP9iLJHV-Y",
+              "title": "Bio 06",
+              "topic": "BIOLOGY",
+              "date": "2026-12-11T05:08:00+00:00",
+              "telegram_message_id": 998,
+              "resources": [],
+              "video_id": "bQP9iLJHV-Y",
+              "url": "https://www.youtube.com/watch?v=bQP9iLJHV-Y",
+              "duration_attempts": 1,
+              "duration_seconds": 8159,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-986-7l1mdVnSMTw",
               "source_key": "-1004422905051:986:7l1mdVnSMTw",
               "title": "https://youtu.be/7l1mdVnSMTw?si=6npgcHcWRNy1kyXo",
@@ -17269,6 +17283,20 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-997-3hh0XWLkdrA",
+              "source_key": "-1004422905051:997:3hh0XWLkdrA",
+              "title": "MATH 26",
+              "topic": "MATH",
+              "date": "2026-12-11T05:07:37+00:00",
+              "telegram_message_id": 997,
+              "resources": [],
+              "video_id": "3hh0XWLkdrA",
+              "url": "https://www.youtube.com/watch?v=3hh0XWLkdrA",
+              "duration_attempts": 1,
+              "duration_seconds": 10275,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-993-PzolX0hit7s",
               "source_key": "-1004422905051:993:PzolX0hit7s",
               "title": "https://www.youtube.com/live/PzolX0hit7s?si=OTUuv9hxhKK5cyOo",
@@ -17505,7 +17533,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 7
+              "duration_attempts": 8
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
