@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T02:37:54.606680+00:00",
+  "updated_at": "2026-12-12T17:26:44.283018+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -741,6 +741,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-435-e90s_RuTFcw",
+              "source_key": "-1004201359575:435:e90s_RuTFcw",
+              "title": "কপিলদাস মুর্মুর শেষ কাজ",
+              "topic": "BANGLA",
+              "date": "2026-12-12T14:28:52+00:00",
+              "telegram_message_id": 435,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1qez8QvQu1ZncVfNMU0pYr4hlvFUBqNzD/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "e90s_RuTFcw",
+              "url": "https://www.youtube.com/watch?v=e90s_RuTFcw",
+              "duration_attempts": 1,
+              "duration_seconds": 8173,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-428-0rsYO0yliBE",
               "source_key": "-1004201359575:428:0rsYO0yliBE",
@@ -16570,6 +16589,20 @@
           "name": "CHEMISTRY",
           "classes": [
             {
+              "id": "cv--1004422905051-1003-ZRRMlbul2Uo",
+              "source_key": "-1004422905051:1003:ZRRMlbul2Uo",
+              "title": "Chem 06",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-12T12:09:46+00:00",
+              "telegram_message_id": 1003,
+              "resources": [],
+              "video_id": "ZRRMlbul2Uo",
+              "url": "https://www.youtube.com/watch?v=ZRRMlbul2Uo",
+              "duration_attempts": 1,
+              "duration_seconds": 8002,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-985-hOnl2wLcBP0",
               "source_key": "-1004422905051:985:hOnl2wLcBP0",
               "title": "https://www.youtube.com/live/hOnl2wLcBP0?si=RfJKVB-Ytq2GED4L",
@@ -17604,7 +17637,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 9
+              "duration_attempts": 10
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
