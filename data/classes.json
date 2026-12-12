@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-11T09:08:36.186789+00:00",
+  "updated_at": "2026-12-12T02:37:54.606680+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1260,6 +1260,25 @@
           "name": "ENGLISH",
           "classes": [
             {
+              "id": "cv--1004201359575-431-_KwcckGOLgA",
+              "source_key": "-1004201359575:431:_KwcckGOLgA",
+              "title": "Parts Of Speech",
+              "topic": "ENGLISH",
+              "date": "2026-12-11T18:25:28+00:00",
+              "telegram_message_id": 431,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1wpV_Z8Tk9320Ah_ohHs9SxYZSwnn2lPS/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "_KwcckGOLgA",
+              "url": "https://www.youtube.com/watch?v=_KwcckGOLgA",
+              "duration_attempts": 1,
+              "duration_seconds": 6788,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004201359575-427-05wSnNFTrUI",
               "source_key": "-1004201359575:427:05wSnNFTrUI",
               "title": "Poem appreciation, E-mail",
@@ -2307,6 +2326,58 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-434-ynfdEvApNyc",
+              "source_key": "-1004201359575:434:ynfdEvApNyc",
+              "title": "Communication Systems and Networking (কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং) -02",
+              "topic": "ICT",
+              "date": "2026-12-11T18:29:41+00:00",
+              "telegram_message_id": 434,
+              "resources": [],
+              "video_id": "ynfdEvApNyc",
+              "url": "https://www.youtube.com/watch?v=ynfdEvApNyc",
+              "duration_attempts": 1,
+              "duration_seconds": 9978,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-433-razTg7SmVPM",
+              "source_key": "-1004201359575:433:razTg7SmVPM",
+              "title": "Communication Systems and Networking (কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং) -01",
+              "topic": "ICT",
+              "date": "2026-12-11T18:29:41+00:00",
+              "telegram_message_id": 433,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1IqOMiXkwylGa31k5SEggMvJ5cWUUpuYq/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "razTg7SmVPM",
+              "url": "https://www.youtube.com/watch?v=razTg7SmVPM",
+              "duration_attempts": 1,
+              "duration_seconds": 8271,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-430-o0H50JhvXgE",
+              "source_key": "-1004201359575:430:o0H50JhvXgE",
+              "title": "Number Systems and Digital Devices (সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস)- 04",
+              "topic": "ICT",
+              "date": "2026-12-11T18:25:16+00:00",
+              "telegram_message_id": 430,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/19Xaze8ElcYVxyGDBZcxz49B-dgaH1e/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "o0H50JhvXgE",
+              "url": "https://www.youtube.com/watch?v=o0H50JhvXgE",
+              "duration_attempts": 1,
+              "duration_seconds": 11460,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-429-razTg7SmVPM",
               "source_key": "-1004201359575:429:razTg7SmVPM",
@@ -17533,7 +17604,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 8
+              "duration_attempts": 9
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
