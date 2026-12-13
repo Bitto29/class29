@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-13T07:02:56.648553+00:00",
+  "updated_at": "2026-12-13T22:46:03.138472+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -741,6 +741,44 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-443-Mf1s2oG7x3I",
+              "source_key": "-1004201359575:443:Mf1s2oG7x3I",
+              "title": "ব্যাকরণিক শব্দশ্রেণি ও উপসর্গ",
+              "topic": "BANGLA",
+              "date": "2026-12-13T17:57:40+00:00",
+              "telegram_message_id": 443,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1Su03FWG7VAUqgrbuYTu8D_w-I2h74GAK/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "Mf1s2oG7x3I",
+              "url": "https://www.youtube.com/watch?v=Mf1s2oG7x3I",
+              "duration_attempts": 1,
+              "duration_seconds": 9978,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-442-Mf1s2oG7x3I",
+              "source_key": "-1004201359575:442:Mf1s2oG7x3I",
+              "title": "ব্যাকরণিক শব্দশ্রেণি ও উপসর্গ",
+              "topic": "BANGLA",
+              "date": "2026-12-13T17:57:40+00:00",
+              "telegram_message_id": 442,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1Su03FWG7VAUqgrbuYTu8D_w-I2h74GAK/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "Mf1s2oG7x3I",
+              "url": "https://www.youtube.com/watch?v=Mf1s2oG7x3I",
+              "duration_attempts": 1,
+              "duration_seconds": 9978,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-435-e90s_RuTFcw",
               "source_key": "-1004201359575:435:e90s_RuTFcw",
@@ -2345,6 +2383,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-441-izlhJPeIfYo",
+              "source_key": "-1004201359575:441:izlhJPeIfYo",
+              "title": "তথ্য ও যোগাযোগ প্রযুক্তি : বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+              "topic": "ICT",
+              "date": "2026-12-13T15:24:37+00:00",
+              "telegram_message_id": 441,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1d3ayzav0xvNIPNEWS5bMD_bWQ8RU23nP/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "izlhJPeIfYo",
+              "url": "https://www.youtube.com/watch?v=izlhJPeIfYo",
+              "duration_attempts": 1,
+              "duration_seconds": 8331,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-434-ynfdEvApNyc",
               "source_key": "-1004201359575:434:ynfdEvApNyc",
@@ -16589,6 +16646,25 @@
           "name": "CHEMISTRY",
           "classes": [
             {
+              "id": "cv--1004422905051-1007-L6Dk417n9rU",
+              "source_key": "-1004422905051:1007:L6Dk417n9rU",
+              "title": "Regular Live Class Chemistry-07",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-13T18:16:04+00:00",
+              "telegram_message_id": 1007,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "L6Dk417n9rU",
+              "url": "https://www.youtube.com/watch?v=L6Dk417n9rU",
+              "duration_attempts": 1,
+              "duration_seconds": 7931,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1003-ZRRMlbul2Uo",
               "source_key": "-1004422905051:1003:ZRRMlbul2Uo",
               "title": "Chem 06",
@@ -17387,6 +17463,25 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-1008-kutshNHyFe8",
+              "source_key": "-1004422905051:1008:kutshNHyFe8",
+              "title": "Regular Live Class H.Math-05",
+              "topic": "MATH",
+              "date": "2026-12-13T18:16:50+00:00",
+              "telegram_message_id": 1008,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "kutshNHyFe8",
+              "url": "https://www.youtube.com/watch?v=kutshNHyFe8",
+              "duration_attempts": 1,
+              "duration_seconds": 7724,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-997-3hh0XWLkdrA",
               "source_key": "-1004422905051:997:3hh0XWLkdrA",
               "title": "MATH 26",
@@ -17576,6 +17671,25 @@
           "name": "PHYSICS",
           "classes": [
             {
+              "id": "cv--1004422905051-1006-WVh_dLtnae8",
+              "source_key": "-1004422905051:1006:WVh_dLtnae8",
+              "title": "Regular Live Class Physics-08",
+              "topic": "PHYSICS",
+              "date": "2026-12-13T18:14:49+00:00",
+              "telegram_message_id": 1006,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "WVh_dLtnae8",
+              "url": "https://www.youtube.com/watch?v=WVh_dLtnae8",
+              "duration_attempts": 1,
+              "duration_seconds": 5818,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-992-J3ruPVyQL1c",
               "source_key": "-1004422905051:992:J3ruPVyQL1c",
               "title": "https://www.youtube.com/live/J3ruPVyQL1c?si=-33neGdtYQuNVkbI",
@@ -17637,7 +17751,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 11
+              "duration_attempts": 12
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
