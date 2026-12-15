@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T10:17:53.245287+00:00",
+  "updated_at": "2026-12-15T07:47:13.119742+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -741,6 +741,20 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-444-xFTdUdeSmuE",
+              "source_key": "-1004201359575:444:xFTdUdeSmuE",
+              "title": "ব্যাকরণিক শব্দশ্রেণি ও উপসর্গ",
+              "topic": "BANGLA",
+              "date": "2026-12-14T15:32:32+00:00",
+              "telegram_message_id": 444,
+              "resources": [],
+              "video_id": "xFTdUdeSmuE",
+              "url": "https://www.youtube.com/watch?v=xFTdUdeSmuE",
+              "duration_attempts": 1,
+              "duration_seconds": 4777,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-443-Mf1s2oG7x3I",
               "source_key": "-1004201359575:443:Mf1s2oG7x3I",
@@ -17671,6 +17685,20 @@
           "name": "PHYSICS",
           "classes": [
             {
+              "id": "cv--1004422905051-1012-5zikXmq87fM",
+              "source_key": "-1004422905051:1012:5zikXmq87fM",
+              "title": "https://youtu.be/5zikXmq87fM",
+              "topic": "PHYSICS",
+              "date": "2026-12-14T14:40:40+00:00",
+              "telegram_message_id": 1012,
+              "resources": [],
+              "video_id": "5zikXmq87fM",
+              "url": "https://www.youtube.com/watch?v=5zikXmq87fM",
+              "duration_attempts": 1,
+              "duration_seconds": 7742,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1006-WVh_dLtnae8",
               "source_key": "-1004422905051:1006:WVh_dLtnae8",
               "title": "Regular Live Class Physics-08",
@@ -17751,7 +17779,26 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 13
+              "duration_attempts": 14
+            },
+            {
+              "id": "cv--1004422905051-976-5zikXmq87fM",
+              "source_key": "-1004422905051:976:5zikXmq87fM",
+              "title": "Regular Live Class Physics-04",
+              "topic": "PHYSICS",
+              "date": "2026-12-07T05:11:56+00:00",
+              "telegram_message_id": 976,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "5zikXmq87fM",
+              "url": "https://www.youtube.com/watch?v=5zikXmq87fM",
+              "duration_attempts": 1,
+              "duration_seconds": 7742,
+              "duration_checked": true
             },
             {
               "id": "cv--1004422905051-964-ydygDFZDtgY",
