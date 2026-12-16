@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T07:47:13.119742+00:00",
+  "updated_at": "2026-12-16T03:15:11.449294+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -237,6 +237,39 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1003984486117-183-zIWpty6ItGM",
+              "source_key": "-1003984486117:183:zIWpty6ItGM",
+              "title": "what is beauty",
+              "topic": "ENGLISH",
+              "date": "2026-12-15T15:34:47+00:00",
+              "telegram_message_id": 183,
+              "resources": [
+                {
+                  "url": "https://drive.usercontent.google.com/download?id=1ydfeEmoaGDVhNd_VTyFwqtCBXpGdB7ui&export=download&confirm=t",
+                  "label": "drive.usercontent.google.com"
+                }
+              ],
+              "video_id": "zIWpty6ItGM",
+              "url": "https://www.youtube.com/watch?v=zIWpty6ItGM",
+              "duration_attempts": 1,
+              "duration_seconds": 8555,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-181-tG6VEayIkGk",
+              "source_key": "-1003984486117:181:tG6VEayIkGk",
+              "title": "dreams in literature",
+              "topic": "ENGLISH",
+              "date": "2026-12-15T15:31:29+00:00",
+              "telegram_message_id": 181,
+              "resources": [],
+              "video_id": "tG6VEayIkGk",
+              "url": "https://www.youtube.com/watch?v=tG6VEayIkGk",
+              "duration_attempts": 1,
+              "duration_seconds": 7846,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-166-21Z1I3PJgwc",
               "source_key": "-1003984486117:166:21Z1I3PJgwc",
@@ -532,6 +565,67 @@
           "name": "ICT",
           "classes": [
             {
+              "id": "cv--1003984486117-179-HnGNA3ngT5o",
+              "source_key": "-1003984486117:179:HnGNA3ngT5o",
+              "title": "Chapter 05",
+              "topic": "ICT",
+              "date": "2026-12-15T15:29:11+00:00",
+              "telegram_message_id": 179,
+              "resources": [],
+              "video_id": "HnGNA3ngT5o",
+              "url": "https://www.youtube.com/watch?v=HnGNA3ngT5o",
+              "duration_attempts": 1,
+              "duration_seconds": 8560,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-175-oUcNhxFJlxg",
+              "source_key": "-1003984486117:175:oUcNhxFJlxg",
+              "title": "Chapter 2",
+              "topic": "ICT",
+              "date": "2026-12-15T15:26:09+00:00",
+              "telegram_message_id": 175,
+              "resources": [],
+              "video_id": "oUcNhxFJlxg",
+              "url": "https://www.youtube.com/watch?v=oUcNhxFJlxg",
+              "duration_attempts": 1,
+              "duration_seconds": 8495,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-174-9_zsMgJhwfQ",
+              "source_key": "-1003984486117:174:9_zsMgJhwfQ",
+              "title": "chapter 02",
+              "topic": "ICT",
+              "date": "2026-12-15T15:23:48+00:00",
+              "telegram_message_id": 174,
+              "resources": [
+                {
+                  "url": "https://drive.usercontent.google.com/download?id=1SoMRMhhCRC3djCCKWj4Ky409L649PbAX&export=download&confirm=t",
+                  "label": "drive.usercontent.google.com"
+                }
+              ],
+              "video_id": "9_zsMgJhwfQ",
+              "url": "https://www.youtube.com/watch?v=9_zsMgJhwfQ",
+              "duration_attempts": 1,
+              "duration_seconds": 6546,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-171-M9aNnLW9ad0",
+              "source_key": "-1003984486117:171:M9aNnLW9ad0",
+              "title": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (২)",
+              "topic": "ICT",
+              "date": "2026-12-15T15:18:12+00:00",
+              "telegram_message_id": 171,
+              "resources": [],
+              "video_id": "M9aNnLW9ad0",
+              "url": "https://www.youtube.com/watch?v=M9aNnLW9ad0",
+              "duration_attempts": 1,
+              "duration_seconds": 6714,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1003984486117-164-IaiuO773Unc",
               "source_key": "-1003984486117:164:IaiuO773Unc",
               "title": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (1)",
@@ -595,6 +689,25 @@
               "url": "https://www.youtube.com/watch?v=NwIGaBj_6G4",
               "duration_attempts": 1,
               "duration_seconds": 7066,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-151-Da6h76a-vJ0",
+              "source_key": "-1003984486117:151:Da6h76a-vJ0",
+              "title": "ডিজিটাল ডিভাইস ০৪",
+              "topic": "ICT",
+              "date": "2026-12-05T16:29:03+00:00",
+              "telegram_message_id": 151,
+              "resources": [
+                {
+                  "url": "https://drive.usercontent.google.com/download?id=1PeiMvynJbfiy_Z-5ecrC9tEswH2zH0uO&export=download&confirm=t",
+                  "label": "drive.usercontent.google.com"
+                }
+              ],
+              "video_id": "Da6h76a-vJ0",
+              "url": "https://www.youtube.com/watch?v=Da6h76a-vJ0",
+              "duration_attempts": 1,
+              "duration_seconds": 8225,
               "duration_checked": true
             },
             {
@@ -2397,6 +2510,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-449-xK3F9qb4Gqg",
+              "source_key": "-1004201359575:449:xK3F9qb4Gqg",
+              "title": "Database Management System (ডাটাবেজ ম্যানেজমেন্ট সিস্টেম)-01",
+              "topic": "ICT",
+              "date": "2026-12-15T18:28:01+00:00",
+              "telegram_message_id": 449,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1ZH4dkpkkJvbhn61i2ylSQ_KNVSc05gtY/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "xK3F9qb4Gqg",
+              "url": "https://www.youtube.com/watch?v=xK3F9qb4Gqg",
+              "duration_attempts": 1,
+              "duration_seconds": 11467,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-441-izlhJPeIfYo",
               "source_key": "-1004201359575:441:izlhJPeIfYo",
@@ -17779,7 +17911,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 14
+              "duration_attempts": 15
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
