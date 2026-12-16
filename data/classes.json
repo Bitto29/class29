@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T14:37:44.503919+00:00",
+  "updated_at": "2026-12-16T22:24:56.320369+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -565,6 +565,20 @@
           "name": "ICT",
           "classes": [
             {
+              "id": "cv--1003984486117-188-FYIXB1pGsuA",
+              "source_key": "-1003984486117:188:FYIXB1pGsuA",
+              "title": "প্রোগ্রামিং ০২",
+              "topic": "ICT",
+              "date": "2026-12-16T19:37:43+00:00",
+              "telegram_message_id": 188,
+              "resources": [],
+              "video_id": "FYIXB1pGsuA",
+              "url": "https://www.youtube.com/watch?v=FYIXB1pGsuA",
+              "duration_attempts": 1,
+              "duration_seconds": 7195,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1003984486117-179-HnGNA3ngT5o",
               "source_key": "-1003984486117:179:HnGNA3ngT5o",
               "title": "Chapter 05",
@@ -867,6 +881,25 @@
                   "label": "Google Drive"
                 }
               ]
+            },
+            {
+              "id": "cv--1004201359575-450-RU3Ne9TVFSc",
+              "source_key": "-1004201359575:450:RU3Ne9TVFSc",
+              "title": "সোনার তরী ও সুচেতনা",
+              "topic": "BANGLA",
+              "date": "2026-12-16T14:37:24+00:00",
+              "telegram_message_id": 450,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/12K_6LB3e1sW6JO2PH6ZGccHl6cEYzcQN/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "RU3Ne9TVFSc",
+              "url": "https://www.youtube.com/watch?v=RU3Ne9TVFSc",
+              "duration_attempts": 1,
+              "duration_seconds": 5041,
+              "duration_checked": true
             },
             {
               "id": "cv--1004201359575-444-xFTdUdeSmuE",
@@ -2524,6 +2557,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-454-VsglDE3ezAI",
+              "source_key": "-1004201359575:454:VsglDE3ezAI",
+              "title": "Database Management System (ডাটাবেজ ম্যানেজমেন্ট সিস্টেম)-02",
+              "topic": "ICT",
+              "date": "2026-12-16T19:59:37+00:00",
+              "telegram_message_id": 454,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1KkfZv92zjdBlCt-HuKYBShOIeiogDK00/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "VsglDE3ezAI",
+              "url": "https://www.youtube.com/watch?v=VsglDE3ezAI",
+              "duration_attempts": 1,
+              "duration_seconds": 10075,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-449-xK3F9qb4Gqg",
               "source_key": "-1004201359575:449:xK3F9qb4Gqg",
@@ -18039,7 +18091,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 16
+              "duration_attempts": 17
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
