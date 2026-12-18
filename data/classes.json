@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T02:42:33.935373+00:00",
+  "updated_at": "2026-12-18T08:54:11.861887+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -868,6 +868,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1004201359575-467-DHspATfDwQM",
+              "source_key": "-1004201359575:467:DHspATfDwQM",
+              "title": "অনুবাদ ও নির্মিতি",
+              "topic": "BANGLA",
+              "date": "2026-12-18T05:42:19+00:00",
+              "telegram_message_id": 467,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/u/0/uc?id=1Y3Z3lREaZ-4nSZMtxlXnb10xbGyVwBax&export=download",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "DHspATfDwQM",
+              "url": "https://www.youtube.com/watch?v=DHspATfDwQM",
+              "duration_attempts": 1,
+              "duration_seconds": 5296,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-450-links",
               "source_key": "-1004201359575:450:links",
@@ -18091,7 +18110,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 23
+              "duration_attempts": 24
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
