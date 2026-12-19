@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T14:45:02.146344+00:00",
+  "updated_at": "2026-12-19T18:55:46.112952+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -2590,6 +2590,25 @@
         {
           "name": "ICT",
           "classes": [
+            {
+              "id": "cv--1004201359575-507-0qTXiWoCSUE",
+              "source_key": "-1004201359575:507:0qTXiWoCSUE",
+              "title": "ওয়েব ডিজাইন ও HTML - 02",
+              "topic": "ICT",
+              "date": "2026-12-19T18:50:53+00:00",
+              "telegram_message_id": 507,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/u/0/uc?id=15VUPONv1VSaOAHjvO7KHYuAfLDxUjqOY&export=download",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "0qTXiWoCSUE",
+              "url": "https://www.youtube.com/watch?v=0qTXiWoCSUE",
+              "duration_attempts": 1,
+              "duration_seconds": 6917,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-470-nZ-h8_G4HN8",
               "source_key": "-1004201359575:470:nZ-h8_G4HN8",
@@ -18162,7 +18181,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 29
+              "duration_attempts": 30
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
