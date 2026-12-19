@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T02:44:42.332233+00:00",
+  "updated_at": "2026-12-19T08:42:28.234394+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -2451,6 +2451,20 @@
         {
           "name": "General",
           "classes": [
+            {
+              "id": "cv--1004201359575-471-links",
+              "source_key": "-1004201359575:471:links",
+              "title": "2️⃣7",
+              "topic": "General",
+              "date": "2026-12-19T05:23:43+00:00",
+              "telegram_message_id": 471,
+              "resources": [
+                {
+                  "url": "https://t.me/PCBD_OFFICIAL/276",
+                  "label": "t.me"
+                }
+              ]
+            },
             {
               "id": "cv--1004201359575-406-links",
               "source_key": "-1004201359575:406:links",
@@ -17997,6 +18011,25 @@
           "name": "PHYSICS",
           "classes": [
             {
+              "id": "cv--1004422905051-1027-NdF6pJ1kwlg",
+              "source_key": "-1004422905051:1027:NdF6pJ1kwlg",
+              "title": "Regular Live Class Physics-11",
+              "topic": "PHYSICS",
+              "date": "2026-12-19T06:12:03+00:00",
+              "telegram_message_id": 1027,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "NdF6pJ1kwlg",
+              "url": "https://www.youtube.com/watch?v=NdF6pJ1kwlg",
+              "duration_attempts": 1,
+              "duration_seconds": 9569,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1017-zbISbG7ImpY",
               "source_key": "-1004422905051:1017:zbISbG7ImpY",
               "title": "Regular Live Class Physics-10",
@@ -18129,7 +18162,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 27
+              "duration_attempts": 28
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
