@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T16:14:46.785172+00:00",
+  "updated_at": "2026-12-20T20:11:19.013781+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -3058,6 +3058,30 @@
                   "label": "t.me"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "name": "MATH",
+          "classes": [
+            {
+              "id": "cv--1004201359575-535-oIo0TRghFNw",
+              "source_key": "-1004201359575:535:oIo0TRghFNw",
+              "title": "Complex Numbers (জটিল সংখ্যা) -01",
+              "topic": "MATH",
+              "date": "2026-12-20T17:47:03+00:00",
+              "telegram_message_id": 535,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/13AgVMZs-9y6EskaqClnWa_s_W77yFrGJ/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "oIo0TRghFNw",
+              "url": "https://www.youtube.com/watch?v=oIo0TRghFNw",
+              "duration_attempts": 1,
+              "duration_seconds": 7397,
+              "duration_checked": true
             }
           ]
         }
@@ -16858,6 +16882,72 @@
           "name": "BIOLOGY",
           "classes": [
             {
+              "id": "cv--1004422905051-1043-aPZ4I4GovjA",
+              "source_key": "-1004422905051:1043:aPZ4I4GovjA",
+              "title": "Regular Live Class Biology-10",
+              "topic": "BIOLOGY",
+              "date": "2026-12-20T16:36:49+00:00",
+              "telegram_message_id": 1043,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "aPZ4I4GovjA",
+              "url": "https://www.youtube.com/watch?v=aPZ4I4GovjA",
+              "duration_attempts": 1,
+              "duration_seconds": 8493,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-1039-IpvTmCh63yo",
+              "source_key": "-1004422905051:1039:IpvTmCh63yo",
+              "title": "Regular Live Class Biology-09",
+              "topic": "BIOLOGY",
+              "date": "2026-12-20T16:30:05+00:00",
+              "telegram_message_id": 1039,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "IpvTmCh63yo",
+              "url": "https://www.youtube.com/watch?v=IpvTmCh63yo",
+              "duration_attempts": 1,
+              "duration_seconds": 8697,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-1038-aPZ4I4GovjA",
+              "source_key": "-1004422905051:1038:aPZ4I4GovjA",
+              "title": "10",
+              "topic": "BIOLOGY",
+              "date": "2026-12-20T16:28:28+00:00",
+              "telegram_message_id": 1038,
+              "resources": [],
+              "video_id": "aPZ4I4GovjA",
+              "url": "https://www.youtube.com/watch?v=aPZ4I4GovjA",
+              "duration_attempts": 1,
+              "duration_seconds": 8493,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-1032-IpvTmCh63yo",
+              "source_key": "-1004422905051:1032:IpvTmCh63yo",
+              "title": "B9",
+              "topic": "BIOLOGY",
+              "date": "2026-12-20T16:21:34+00:00",
+              "telegram_message_id": 1032,
+              "resources": [],
+              "video_id": "IpvTmCh63yo",
+              "url": "https://www.youtube.com/watch?v=IpvTmCh63yo",
+              "duration_attempts": 1,
+              "duration_seconds": 8697,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1021-PnmeD_LVNag",
               "source_key": "-1004422905051:1021:PnmeD_LVNag",
               "title": "Regular Live Class Biology-08",
@@ -17004,6 +17094,44 @@
         {
           "name": "CHEMISTRY",
           "classes": [
+            {
+              "id": "cv--1004422905051-1042-0gj66DUYEgQ",
+              "source_key": "-1004422905051:1042:0gj66DUYEgQ",
+              "title": "Regular Live Class Chemistry-10",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-20T16:34:08+00:00",
+              "telegram_message_id": 1042,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "0gj66DUYEgQ",
+              "url": "https://www.youtube.com/watch?v=0gj66DUYEgQ",
+              "duration_attempts": 1,
+              "duration_seconds": 8980,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-1041-qlg34tqKCP0",
+              "source_key": "-1004422905051:1041:qlg34tqKCP0",
+              "title": "Regular Live Class Chemistry-09",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-20T16:32:38+00:00",
+              "telegram_message_id": 1041,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "qlg34tqKCP0",
+              "url": "https://www.youtube.com/watch?v=qlg34tqKCP0",
+              "duration_attempts": 1,
+              "duration_seconds": 7624,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004422905051-1019-Cc_jgeOE4aA",
               "source_key": "-1004422905051:1019:Cc_jgeOE4aA",
@@ -17841,6 +17969,44 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-1040-LWOQkOYb3QA",
+              "source_key": "-1004422905051:1040:LWOQkOYb3QA",
+              "title": "Regular Live Class H.Math-27",
+              "topic": "MATH",
+              "date": "2026-12-20T16:31:31+00:00",
+              "telegram_message_id": 1040,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "LWOQkOYb3QA",
+              "url": "https://www.youtube.com/watch?v=LWOQkOYb3QA",
+              "duration_attempts": 1,
+              "duration_seconds": 11696,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-1037-0R_OKCkE6qI",
+              "source_key": "-1004422905051:1037:0R_OKCkE6qI",
+              "title": "Regular Live Class H.Math-07",
+              "topic": "MATH",
+              "date": "2026-12-20T16:28:06+00:00",
+              "telegram_message_id": 1037,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "0R_OKCkE6qI",
+              "url": "https://www.youtube.com/watch?v=0R_OKCkE6qI",
+              "duration_attempts": 1,
+              "duration_seconds": 10563,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1018-T2-z7WTr5Pk",
               "source_key": "-1004422905051:1018:T2-z7WTr5Pk",
               "title": "Regular Live Class H.Math-06",
@@ -18219,7 +18385,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 35
+              "duration_attempts": 36
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
