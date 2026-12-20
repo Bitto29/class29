@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T05:45:01.677562+00:00",
+  "updated_at": "2026-12-20T11:15:15.898885+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1501,6 +1501,44 @@
                 {
                   "url": "https://t.me/c/4201359575/14/328",
                   "label": "t.me"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BIOLOGY",
+          "classes": [
+            {
+              "id": "cv--1004201359575-533-gL7JId6ucUk",
+              "source_key": "-1004201359575:533:gL7JId6ucUk",
+              "title": "Plant Reproduction (উদ্ভিদ প্ৰজনন) -01",
+              "topic": "BIOLOGY",
+              "date": "2026-12-20T08:31:35+00:00",
+              "telegram_message_id": 533,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1mwOLPhRB1Jir_vYj8-gzZSTfLdwcqI8L/view",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "gL7JId6ucUk",
+              "url": "https://www.youtube.com/watch?v=gL7JId6ucUk",
+              "duration_attempts": 1,
+              "duration_seconds": 8526,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-532-links",
+              "source_key": "-1004201359575:532:links",
+              "title": "MARKED BOOK",
+              "topic": "BIOLOGY",
+              "date": "2026-12-20T08:31:17+00:00",
+              "telegram_message_id": 532,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1E4UYuswe7gocicoWnKw0wT5FIxGx5hby/view?usp=drivesdk",
+                  "label": "Google Drive"
                 }
               ]
             }
@@ -18181,7 +18219,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 33
+              "duration_attempts": 34
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
