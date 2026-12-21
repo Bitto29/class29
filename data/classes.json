@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T09:47:44.082832+00:00",
+  "updated_at": "2026-12-21T19:33:09.129678+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1545,6 +1545,30 @@
           ]
         },
         {
+          "name": "CHEMISTRY",
+          "classes": [
+            {
+              "id": "cv--1004201359575-537-OzwbGZHq5Wk",
+              "source_key": "-1004201359575:537:OzwbGZHq5Wk",
+              "title": "তড়িৎ রসায়ন ০১",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-21T12:00:08+00:00",
+              "telegram_message_id": 537,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/u/0/uc?id=1T6Hzf7vZeFwZbL0MZcaAWp7gv4xmXODk&export=download",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "OzwbGZHq5Wk",
+              "url": "https://www.youtube.com/watch?v=OzwbGZHq5Wk",
+              "duration_attempts": 1,
+              "duration_seconds": 8233,
+              "duration_checked": true
+            }
+          ]
+        },
+        {
           "name": "ENGLISH",
           "classes": [
             {
@@ -2667,6 +2691,20 @@
               "duration_checked": true
             },
             {
+              "id": "cv--1004201359575-469-links",
+              "source_key": "-1004201359575:469:links",
+              "title": "MCQ SHEET",
+              "topic": "ICT",
+              "date": "2026-12-18T16:04:54+00:00",
+              "telegram_message_id": 469,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/11vg33Jxc_HqPCG9fieJWrgu2gMa2BsZc/view?fbclid=IwY2xjawWWC3dleHRuA2FlbQIxMQBwZG9mBHNydGMGYXBwX2lkDzQwOTk2MjYyMzA4NTYwOQABH1jB4HxE4zMwMn0t2smn8Oh0ptrQUJHCgP_VeUT4KgW9zT6cDc6Dz2ScOMqE_aem_f0qU4YTdpjO7cQ5doguciA",
+                  "label": "Google Drive"
+                }
+              ]
+            },
+            {
               "id": "cv--1004201359575-454-VsglDE3ezAI",
               "source_key": "-1004201359575:454:VsglDE3ezAI",
               "title": "Database Management System (ডাটাবেজ ম্যানেজমেন্ট সিস্টেম)-02",
@@ -3081,6 +3119,25 @@
               "url": "https://www.youtube.com/watch?v=oIo0TRghFNw",
               "duration_attempts": 1,
               "duration_seconds": 7397,
+              "duration_checked": true
+            }
+          ]
+        },
+        {
+          "name": "PHYSICS",
+          "classes": [
+            {
+              "id": "cv--1004201359575-538-KnogJLWHt90",
+              "source_key": "-1004201359575:538:KnogJLWHt90",
+              "title": "Thermodynamics ( তাপগতিবিদ্যা ) - ০১",
+              "topic": "PHYSICS",
+              "date": "2026-12-21T19:17:21+00:00",
+              "telegram_message_id": 538,
+              "resources": [],
+              "video_id": "KnogJLWHt90",
+              "url": "https://www.youtube.com/watch?v=KnogJLWHt90",
+              "duration_attempts": 1,
+              "duration_seconds": 10121,
               "duration_checked": true
             }
           ]
@@ -18385,7 +18442,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 39
+              "duration_attempts": 40
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
