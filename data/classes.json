@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T08:05:41.003604+00:00",
+  "updated_at": "2026-12-22T15:49:50.760624+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -237,6 +237,109 @@
         {
           "name": "ENGLISH",
           "classes": [
+            {
+              "id": "cv--1003984486117-216-cYRBBI2CvI0",
+              "source_key": "-1003984486117:216:cYRBBI2CvI0",
+              "title": "Peace and Conflict",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T14:19:31+00:00",
+              "telegram_message_id": 216,
+              "resources": [],
+              "video_id": "cYRBBI2CvI0",
+              "url": "https://www.youtube.com/watch?v=cYRBBI2CvI0",
+              "duration_attempts": 1,
+              "duration_seconds": 7306,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-215-UrtPH2qORpc",
+              "source_key": "-1003984486117:215:UrtPH2qORpc",
+              "title": "Manners around the World; Etiquette Netiquette; Food Culture; Fitness; Consumerism",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T14:19:31+00:00",
+              "telegram_message_id": 215,
+              "resources": [],
+              "video_id": "UrtPH2qORpc",
+              "url": "https://www.youtube.com/watch?v=UrtPH2qORpc",
+              "duration_attempts": 1,
+              "duration_seconds": 3216,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-214-smT8TVXAa5I",
+              "source_key": "-1003984486117:214:smT8TVXAa5I",
+              "title": "The Story of Shilpi; Say 'No' to Bullying",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T14:19:31+00:00",
+              "telegram_message_id": 214,
+              "resources": [],
+              "video_id": "smT8TVXAa5I",
+              "url": "https://www.youtube.com/watch?v=smT8TVXAa5I",
+              "duration_attempts": 1,
+              "duration_seconds": 8589,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-213-Y4ruSez_bXk",
+              "source_key": "-1003984486117:213:Y4ruSez_bXk",
+              "title": "1. The Storm & Stress of Adolescence2. ⁠Adolescence and Some Related Problems in Bangladesh",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T14:19:31+00:00",
+              "telegram_message_id": 213,
+              "resources": [],
+              "video_id": "Y4ruSez_bXk",
+              "url": "https://www.youtube.com/watch?v=Y4ruSez_bXk",
+              "duration_attempts": 1,
+              "duration_seconds": 6430,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-212-_zzjUdJicDU",
+              "source_key": "-1003984486117:212:_zzjUdJicDU",
+              "title": "Topic: Scaling a Mountain Peak or Riding Your Dream?",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T14:19:31+00:00",
+              "telegram_message_id": 212,
+              "resources": [],
+              "video_id": "_zzjUdJicDU",
+              "url": "https://www.youtube.com/watch?v=_zzjUdJicDU",
+              "duration_attempts": 1,
+              "duration_seconds": 4580,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-204-tG6VEayIkGk",
+              "source_key": "-1003984486117:204:tG6VEayIkGk",
+              "title": "What is a Dream?, Dreams in Literature",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T13:59:16+00:00",
+              "telegram_message_id": 204,
+              "resources": [],
+              "video_id": "tG6VEayIkGk",
+              "url": "https://www.youtube.com/watch?v=tG6VEayIkGk",
+              "duration_attempts": 1,
+              "duration_seconds": 7846,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-197-PrwwQcgEbeU",
+              "source_key": "-1003984486117:197:PrwwQcgEbeU",
+              "title": "Myths of Bengal; Icarus; The Legend of Gazi; Khona",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T13:54:55+00:00",
+              "telegram_message_id": 197,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/203",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "PrwwQcgEbeU",
+              "url": "https://www.youtube.com/watch?v=PrwwQcgEbeU",
+              "duration_attempts": 1,
+              "duration_seconds": 10091,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-183-zIWpty6ItGM",
               "source_key": "-1003984486117:183:zIWpty6ItGM",
@@ -18442,7 +18545,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 42
+              "duration_attempts": 43
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
