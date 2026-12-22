@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T15:49:50.760624+00:00",
+  "updated_at": "2026-12-22T21:06:55.250967+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -3205,6 +3205,20 @@
         {
           "name": "MATH",
           "classes": [
+            {
+              "id": "cv--1004201359575-539-L4oeWgMqNRk",
+              "source_key": "-1004201359575:539:L4oeWgMqNRk",
+              "title": "Complex Number ( জটিল সংখ্যা ) - 02",
+              "topic": "MATH",
+              "date": "2026-12-22T16:49:09+00:00",
+              "telegram_message_id": 539,
+              "resources": [],
+              "video_id": "L4oeWgMqNRk",
+              "url": "https://www.youtube.com/watch?v=L4oeWgMqNRk",
+              "duration_attempts": 1,
+              "duration_seconds": 6289,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-535-oIo0TRghFNw",
               "source_key": "-1004201359575:535:oIo0TRghFNw",
@@ -18545,7 +18559,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 43
+              "duration_attempts": 44
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
