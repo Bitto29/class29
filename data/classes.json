@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T01:19:48.134953+00:00",
+  "updated_at": "2026-12-23T07:25:12.273215+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,44 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-221-jJI_zivZ2No",
+              "source_key": "-1003984486117:221:jJI_zivZ2No",
+              "title": "সমাস, আঠারো বছর বয়স, আমি কিংবদন্তি কথা বলছি",
+              "topic": "BANGLA",
+              "date": "2026-12-23T04:11:47+00:00",
+              "telegram_message_id": 221,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/219",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "jJI_zivZ2No",
+              "url": "https://www.youtube.com/watch?v=jJI_zivZ2No",
+              "duration_attempts": 1,
+              "duration_seconds": 2781,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-220-STJvsb8477M",
+              "source_key": "-1003984486117:220:STJvsb8477M",
+              "title": "সমাস",
+              "topic": "BANGLA",
+              "date": "2026-12-23T04:10:30+00:00",
+              "telegram_message_id": 220,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/218",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "STJvsb8477M",
+              "url": "https://www.youtube.com/watch?v=STJvsb8477M",
+              "duration_attempts": 1,
+              "duration_seconds": 1915,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-147-zg6qI75LWUw",
               "source_key": "-1003984486117:147:zg6qI75LWUw",
@@ -305,6 +343,25 @@
               "url": "https://www.youtube.com/watch?v=_zzjUdJicDU",
               "duration_attempts": 1,
               "duration_seconds": 4580,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1003984486117-217-aubeCpJGplk",
+              "source_key": "-1003984486117:217:aubeCpJGplk",
+              "title": "The greta effect, পানি পানি",
+              "topic": "ENGLISH",
+              "date": "2026-12-22T14:19:31+00:00",
+              "telegram_message_id": 217,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/206",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "aubeCpJGplk",
+              "url": "https://www.youtube.com/watch?v=aubeCpJGplk",
+              "duration_attempts": 1,
+              "duration_seconds": 4156,
               "duration_checked": true
             },
             {
@@ -18559,7 +18616,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 45
+              "duration_attempts": 46
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
