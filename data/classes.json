@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T07:25:12.273215+00:00",
+  "updated_at": "2026-12-23T15:09:48.006372+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -3300,6 +3300,25 @@
         {
           "name": "PHYSICS",
           "classes": [
+            {
+              "id": "cv--1004201359575-541-gqRP889_8t4",
+              "source_key": "-1004201359575:541:gqRP889_8t4",
+              "title": "Thermodynamics ( তাপগতিবিদ্যা ) - ০২",
+              "topic": "PHYSICS",
+              "date": "2026-12-23T13:00:32+00:00",
+              "telegram_message_id": 541,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/17zx6zUkR_1m719o2ddkMuAIblgXd3qtD/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "gqRP889_8t4",
+              "url": "https://www.youtube.com/watch?v=gqRP889_8t4",
+              "duration_attempts": 1,
+              "duration_seconds": 9644,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-538-KnogJLWHt90",
               "source_key": "-1004201359575:538:KnogJLWHt90",
@@ -18616,7 +18635,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 46
+              "duration_attempts": 47
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
