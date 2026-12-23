@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T15:09:48.006372+00:00",
+  "updated_at": "2026-12-23T20:47:18.852276+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1669,6 +1669,20 @@
         {
           "name": "BIOLOGY",
           "classes": [
+            {
+              "id": "cv--1004201359575-545-aG7wsKjwJE8",
+              "source_key": "-1004201359575:545:aG7wsKjwJE8",
+              "title": "উদ্ভিদ প্রজনন ০২",
+              "topic": "BIOLOGY",
+              "date": "2026-12-23T18:26:21+00:00",
+              "telegram_message_id": 545,
+              "resources": [],
+              "video_id": "aG7wsKjwJE8",
+              "url": "https://www.youtube.com/watch?v=aG7wsKjwJE8",
+              "duration_attempts": 1,
+              "duration_seconds": 9519,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-533-gL7JId6ucUk",
               "source_key": "-1004201359575:533:gL7JId6ucUk",
@@ -18635,7 +18649,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 47
+              "duration_attempts": 48
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
