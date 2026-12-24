@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T14:58:13.879731+00:00",
+  "updated_at": "2026-12-24T20:35:37.608597+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-235-RhTRrwmGlWo",
+              "source_key": "-1003984486117:235:RhTRrwmGlWo",
+              "title": "সমাস ২",
+              "topic": "BANGLA",
+              "date": "2026-12-24T17:57:52+00:00",
+              "telegram_message_id": 235,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/236",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "RhTRrwmGlWo",
+              "url": "https://www.youtube.com/watch?v=RhTRrwmGlWo",
+              "duration_attempts": 1,
+              "duration_seconds": 3069,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-221-jJI_zivZ2No",
               "source_key": "-1003984486117:221:jJI_zivZ2No",
@@ -1776,6 +1795,24 @@
                   "label": "Google Drive"
                 }
               ]
+            },
+            {
+              "id": "cv--1004201359575-515-links",
+              "source_key": "-1004201359575:515:links",
+              "title": "BIOLOGY 1ST PAPER",
+              "topic": "BIOLOGY",
+              "date": "2026-12-19T18:53:41+00:00",
+              "telegram_message_id": 515,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4201359575/257/479",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4201359575/257/480",
+                  "label": "t.me"
+                }
+              ]
             }
           ]
         },
@@ -1800,6 +1837,24 @@
               "duration_attempts": 1,
               "duration_seconds": 8233,
               "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-523-links",
+              "source_key": "-1004201359575:523:links",
+              "title": "CHEMISTRY 1ST PAPER",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-19T18:54:03+00:00",
+              "telegram_message_id": 523,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4201359575/259/494",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4201359575/259/495",
+                  "label": "t.me"
+                }
+              ]
             }
           ]
         },
@@ -3338,6 +3393,20 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004201359575-557-links",
+              "source_key": "-1004201359575:557:links",
+              "title": "বিন্যাস ও সমাবেশ ০১",
+              "topic": "MATH",
+              "date": "2026-12-24T18:18:05+00:00",
+              "telegram_message_id": 557,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1F4TPfsW2FE8h5Bp96U0iGrCIFNdxMCs0/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ]
+            },
+            {
               "id": "cv--1004201359575-539-L4oeWgMqNRk",
               "source_key": "-1004201359575:539:L4oeWgMqNRk",
               "title": "Complex Number ( জটিল সংখ্যা ) - 02",
@@ -3369,6 +3438,52 @@
               "duration_attempts": 1,
               "duration_seconds": 7397,
               "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-519-links",
+              "source_key": "-1004201359575:519:links",
+              "title": "HIGHER MATH 1ST PAPER",
+              "topic": "MATH",
+              "date": "2026-12-19T18:53:52+00:00",
+              "telegram_message_id": 519,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4201359575/258/487",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4201359575/258/488",
+                  "label": "t.me"
+                }
+              ]
+            },
+            {
+              "id": "cv--1004201359575-488-links",
+              "source_key": "-1004201359575:488:links",
+              "title": "ᯓ➤ CHAPTER 01",
+              "topic": "MATH",
+              "date": "2026-12-19T18:37:56+00:00",
+              "telegram_message_id": 488,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4201359575/258/534",
+                  "label": "t.me"
+                }
+              ]
+            },
+            {
+              "id": "cv--1004201359575-487-links",
+              "source_key": "-1004201359575:487:links",
+              "title": "ᯓ➤ CHAPTER 01",
+              "topic": "MATH",
+              "date": "2026-12-19T18:37:53+00:00",
+              "telegram_message_id": 487,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4201359575/258/552",
+                  "label": "t.me"
+                }
+              ]
             }
           ]
         },
@@ -3407,6 +3522,24 @@
               "duration_attempts": 1,
               "duration_seconds": 10121,
               "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-527-links",
+              "source_key": "-1004201359575:527:links",
+              "title": "PHYSICS 1ST PAPER",
+              "topic": "PHYSICS",
+              "date": "2026-12-19T18:54:11+00:00",
+              "telegram_message_id": 527,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4201359575/260/501",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4201359575/260/502",
+                  "label": "t.me"
+                }
+              ]
             }
           ]
         }
@@ -18710,7 +18843,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 51
+              "duration_attempts": 52
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
