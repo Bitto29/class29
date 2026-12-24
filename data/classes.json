@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T07:20:40.219896+00:00",
+  "updated_at": "2026-12-24T14:58:13.879731+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1711,6 +1711,25 @@
         {
           "name": "BIOLOGY",
           "classes": [
+            {
+              "id": "cv--1004201359575-549-pR6G3X6y05A",
+              "source_key": "-1004201359575:549:pR6G3X6y05A",
+              "title": "সমন্বয় ও নিয়ন্ত্রণ ০১",
+              "topic": "BIOLOGY",
+              "date": "2026-12-24T12:13:32+00:00",
+              "telegram_message_id": 549,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1WLK79hATtrNob1Do5q1fIpB4bSVWdL0K/view",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "pR6G3X6y05A",
+              "url": "https://www.youtube.com/watch?v=pR6G3X6y05A",
+              "duration_attempts": 1,
+              "duration_seconds": 7161,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-545-aG7wsKjwJE8",
               "source_key": "-1004201359575:545:aG7wsKjwJE8",
@@ -18691,7 +18710,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 50
+              "duration_attempts": 51
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
