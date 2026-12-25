@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T00:43:46.921444+00:00",
+  "updated_at": "2026-12-25T07:06:59.758862+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -3405,6 +3405,25 @@
                   "label": "Google Drive"
                 }
               ]
+            },
+            {
+              "id": "cv--1004201359575-557-Xr32H8I-enU",
+              "source_key": "-1004201359575:557:Xr32H8I-enU",
+              "title": "বিন্যাস ও সমাবেশ ০১",
+              "topic": "MATH",
+              "date": "2026-12-24T18:18:05+00:00",
+              "telegram_message_id": 557,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1F4TPfsW2FE8h5Bp96U0iGrCIFNdxMCs0/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "Xr32H8I-enU",
+              "url": "https://www.youtube.com/watch?v=Xr32H8I-enU",
+              "duration_attempts": 1,
+              "duration_seconds": 11593,
+              "duration_checked": true
             },
             {
               "id": "cv--1004201359575-539-L4oeWgMqNRk",
@@ -18843,7 +18862,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 53
+              "duration_attempts": 54
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
