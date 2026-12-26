@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T06:16:22.822383+00:00",
+  "updated_at": "2026-12-26T13:28:32.328835+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1730,6 +1730,20 @@
         {
           "name": "BIOLOGY",
           "classes": [
+            {
+              "id": "cv--1004201359575-564-URBAG2_y7ec",
+              "source_key": "-1004201359575:564:URBAG2_y7ec",
+              "title": "সমন্বয় ও নিয়ন্ত্রণ ০২",
+              "topic": "BIOLOGY",
+              "date": "2026-12-26T11:36:47+00:00",
+              "telegram_message_id": 564,
+              "resources": [],
+              "video_id": "URBAG2_y7ec",
+              "url": "https://www.youtube.com/watch?v=URBAG2_y7ec",
+              "duration_attempts": 1,
+              "duration_seconds": 8154,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-549-pR6G3X6y05A",
               "source_key": "-1004201359575:549:pR6G3X6y05A",
@@ -19035,7 +19049,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 58
+              "duration_attempts": 59
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
