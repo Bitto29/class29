@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T00:16:41.409461+00:00",
+  "updated_at": "2026-12-26T06:16:22.822383+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -18535,6 +18535,20 @@
           "name": "MATH",
           "classes": [
             {
+              "id": "cv--1004422905051-1058-UI5S_UGto8o",
+              "source_key": "-1004422905051:1058:UI5S_UGto8o",
+              "title": "https://www.youtube.com/live/UI5S_UGto8o?si=YYhXV7BzJxwwSa78",
+              "topic": "MATH",
+              "date": "2026-12-26T05:53:28+00:00",
+              "telegram_message_id": 1058,
+              "resources": [],
+              "video_id": "UI5S_UGto8o",
+              "url": "https://www.youtube.com/watch?v=UI5S_UGto8o",
+              "duration_attempts": 1,
+              "duration_seconds": 8693,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1055-0y6-Uij95NE",
               "source_key": "-1004422905051:1055:0y6-Uij95NE",
               "title": "https://www.youtube.com/live/0y6-Uij95NE?si=9d9MZjsLrYKZN4oE",
@@ -19021,7 +19035,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 57
+              "duration_attempts": 58
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
