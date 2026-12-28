@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T03:00:15.761554+00:00",
+  "updated_at": "2026-12-28T11:12:41.522861+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-237-jlz11sdDuEQ",
+              "source_key": "-1003984486117:237:jlz11sdDuEQ",
+              "title": "অপপ্রয়োগ",
+              "topic": "BANGLA",
+              "date": "2026-12-28T05:08:47+00:00",
+              "telegram_message_id": 237,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/238",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "jlz11sdDuEQ",
+              "url": "https://www.youtube.com/watch?v=jlz11sdDuEQ",
+              "duration_attempts": 1,
+              "duration_seconds": 2761,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-235-RhTRrwmGlWo",
               "source_key": "-1003984486117:235:RhTRrwmGlWo",
@@ -1861,6 +1880,25 @@
         {
           "name": "CHEMISTRY",
           "classes": [
+            {
+              "id": "cv--1004201359575-572-kbMY3ff6Xys",
+              "source_key": "-1004201359575:572:kbMY3ff6Xys",
+              "title": "তড়িৎ রসায়ন পর্ব ০৩",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-28T08:30:32+00:00",
+              "telegram_message_id": 572,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1YwoKslYL1WjxlXA-ARXN-QJvWb1RMJcI/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "kbMY3ff6Xys",
+              "url": "https://www.youtube.com/watch?v=kbMY3ff6Xys",
+              "duration_attempts": 1,
+              "duration_seconds": 7938,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-560-g5PxOKcARZ4",
               "source_key": "-1004201359575:560:g5PxOKcARZ4",
@@ -19087,7 +19125,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 67
+              "duration_attempts": 68
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
