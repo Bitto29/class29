@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T11:12:41.522861+00:00",
+  "updated_at": "2026-12-28T21:36:01.160148+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -3660,6 +3660,25 @@
         {
           "name": "PHYSICS",
           "classes": [
+            {
+              "id": "cv--1004201359575-573-BT_iGxx3LbU",
+              "source_key": "-1004201359575:573:BT_iGxx3LbU",
+              "title": "তাপগতিবিদ্যা পর্ব ০৩",
+              "topic": "PHYSICS",
+              "date": "2026-12-28T18:53:56+00:00",
+              "telegram_message_id": 573,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1YAMvr-k4bawlvpWp2kHcuag9-4nBROrM/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "BT_iGxx3LbU",
+              "url": "https://www.youtube.com/watch?v=BT_iGxx3LbU",
+              "duration_attempts": 1,
+              "duration_seconds": 11624,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-541-gqRP889_8t4",
               "source_key": "-1004201359575:541:gqRP889_8t4",
@@ -19125,7 +19144,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 68
+              "duration_attempts": 69
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
