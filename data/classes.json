@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T12:21:03.779327+00:00",
+  "updated_at": "2026-12-29T20:14:52.353998+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-241-jl5jNVw8Vtw",
+              "source_key": "-1003984486117:241:jl5jNVw8Vtw",
+              "title": "উচ্চারণ, নেকলেস",
+              "topic": "BANGLA",
+              "date": "2026-12-29T13:03:21+00:00",
+              "telegram_message_id": 241,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/240",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "jl5jNVw8Vtw",
+              "url": "https://www.youtube.com/watch?v=jl5jNVw8Vtw",
+              "duration_attempts": 1,
+              "duration_seconds": 3371,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-237-jlz11sdDuEQ",
               "source_key": "-1003984486117:237:jlz11sdDuEQ",
@@ -3486,6 +3505,25 @@
         {
           "name": "MATH",
           "classes": [
+            {
+              "id": "cv--1004201359575-574-OkFowg8_R_g",
+              "source_key": "-1004201359575:574:OkFowg8_R_g",
+              "title": "বিন্যাস ও সমাবেশ ০২",
+              "topic": "MATH",
+              "date": "2026-12-29T15:35:33+00:00",
+              "telegram_message_id": 574,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/1bDQOGOq2wn5XL8Jkog6sh9mljI3dAhZi/view?usp=drivesdk",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "OkFowg8_R_g",
+              "url": "https://www.youtube.com/watch?v=OkFowg8_R_g",
+              "duration_attempts": 1,
+              "duration_seconds": 12946,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-571-Xr32H8I-enU",
               "source_key": "-1004201359575:571:Xr32H8I-enU",
@@ -19144,7 +19182,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 71
+              "duration_attempts": 72
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
