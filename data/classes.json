@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-29T20:14:52.353998+00:00",
+  "updated_at": "2026-12-30T01:24:31.583825+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1899,6 +1899,20 @@
         {
           "name": "CHEMISTRY",
           "classes": [
+            {
+              "id": "cv--1004201359575-575-cbLC5yZlHK4",
+              "source_key": "-1004201359575:575:cbLC5yZlHK4",
+              "title": "তড়িৎ রসায়ন পর্ব ০৪",
+              "topic": "CHEMISTRY",
+              "date": "2026-12-30T00:18:30+00:00",
+              "telegram_message_id": 575,
+              "resources": [],
+              "video_id": "cbLC5yZlHK4",
+              "url": "https://www.youtube.com/watch?v=cbLC5yZlHK4",
+              "duration_attempts": 1,
+              "duration_seconds": 11252,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-572-kbMY3ff6Xys",
               "source_key": "-1004201359575:572:kbMY3ff6Xys",
@@ -19182,7 +19196,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 72
+              "duration_attempts": 73
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
