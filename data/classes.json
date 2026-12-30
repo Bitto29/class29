@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T16:29:31.937420+00:00",
+  "updated_at": "2026-12-30T22:25:57.917195+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1768,6 +1768,39 @@
         {
           "name": "BIOLOGY",
           "classes": [
+            {
+              "id": "cv--1004201359575-579-NAGlVNtvlGs",
+              "source_key": "-1004201359575:579:NAGlVNtvlGs",
+              "title": "https://youtu.be/NAGlVNtvlGs?si=PuthvJnc1tTSsRFY",
+              "topic": "BIOLOGY",
+              "date": "2026-12-30T19:02:38+00:00",
+              "telegram_message_id": 579,
+              "resources": [],
+              "video_id": "NAGlVNtvlGs",
+              "url": "https://www.youtube.com/watch?v=NAGlVNtvlGs",
+              "duration_attempts": 1,
+              "duration_seconds": 10197,
+              "duration_checked": true
+            },
+            {
+              "id": "cv--1004201359575-578-0KJQU1vIIIU",
+              "source_key": "-1004201359575:578:0KJQU1vIIIU",
+              "title": "জিনতত্ত্ব ও বিবর্তন ০১ // part 1",
+              "topic": "BIOLOGY",
+              "date": "2026-12-30T17:48:18+00:00",
+              "telegram_message_id": 578,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/17KXCHWDPTLevKPJmILjujeiSmyqkS6WG/view",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "0KJQU1vIIIU",
+              "url": "https://www.youtube.com/watch?v=0KJQU1vIIIU",
+              "duration_attempts": 1,
+              "duration_seconds": 2189,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-564-URBAG2_y7ec",
               "source_key": "-1004201359575:564:URBAG2_y7ec",
@@ -19367,7 +19400,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 75
+              "duration_attempts": 76
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
