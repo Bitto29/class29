@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T03:00:41.218570+00:00",
+  "updated_at": "2026-12-31T10:37:28.119115+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,20 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-243-s5RvlZts_zI",
+              "source_key": "-1003984486117:243:s5RvlZts_zI",
+              "title": "প্রকৃতি ও প্রত্যয়, ফেব্রুয়ারি ১৯৬৯",
+              "topic": "BANGLA",
+              "date": "2026-12-31T04:05:15+00:00",
+              "telegram_message_id": 243,
+              "resources": [],
+              "video_id": "s5RvlZts_zI",
+              "url": "https://www.youtube.com/watch?v=s5RvlZts_zI",
+              "duration_attempts": 1,
+              "duration_seconds": 800,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-241-jl5jNVw8Vtw",
               "source_key": "-1003984486117:241:jl5jNVw8Vtw",
@@ -19183,6 +19197,25 @@
           "name": "PHYSICS",
           "classes": [
             {
+              "id": "cv--1004422905051-1073-RHjttALEFsQ",
+              "source_key": "-1004422905051:1073:RHjttALEFsQ",
+              "title": "Regular Live Class Physics - 17",
+              "topic": "PHYSICS",
+              "date": "2026-12-31T05:48:53+00:00",
+              "telegram_message_id": 1073,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/drive/folders/1t4Ef9mWZmHZ2F2qLjsP7QzBMjmNQIV0w",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "RHjttALEFsQ",
+              "url": "https://www.youtube.com/watch?v=RHjttALEFsQ",
+              "duration_attempts": 1,
+              "duration_seconds": 8416,
+              "duration_checked": true
+            },
+            {
               "id": "cv--1004422905051-1064-9dXAS5Y4wrU",
               "source_key": "-1004422905051:1064:9dXAS5Y4wrU",
               "title": "Regular Live Class Physics-16",
@@ -19414,7 +19447,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 77
+              "duration_attempts": 78
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
