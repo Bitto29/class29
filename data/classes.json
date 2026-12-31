@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-31T10:37:28.119115+00:00",
+  "updated_at": "2026-12-31T18:12:12.647788+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -1782,6 +1782,25 @@
         {
           "name": "BIOLOGY",
           "classes": [
+            {
+              "id": "cv--1004201359575-581-lPI6ccpsvzE",
+              "source_key": "-1004201359575:581:lPI6ccpsvzE",
+              "title": "জিনতত্ত্ব ও বিবর্তন ০২",
+              "topic": "BIOLOGY",
+              "date": "2026-12-31T16:07:12+00:00",
+              "telegram_message_id": 581,
+              "resources": [
+                {
+                  "url": "https://drive.google.com/file/d/17KXCHWDPTLevKPJmILjujeiSmyqkS6WG/view?usp=drive_open",
+                  "label": "Google Drive"
+                }
+              ],
+              "video_id": "lPI6ccpsvzE",
+              "url": "https://www.youtube.com/watch?v=lPI6ccpsvzE",
+              "duration_attempts": 1,
+              "duration_seconds": 3215,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-580-NAGlVNtvlGs",
               "source_key": "-1004201359575:580:NAGlVNtvlGs",
@@ -19447,7 +19466,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 78
+              "duration_attempts": 79
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
