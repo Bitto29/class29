@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T04:07:29.109591+00:00",
+  "updated_at": "2027-01-01T12:58:26.824337+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -3599,6 +3599,20 @@
         {
           "name": "MATH",
           "classes": [
+            {
+              "id": "cv--1004201359575-583-8ybPFy12t2U",
+              "source_key": "-1004201359575:583:8ybPFy12t2U",
+              "title": "বিন্যাস ও সমাবেশ ০৩",
+              "topic": "MATH",
+              "date": "2027-01-01T05:24:51+00:00",
+              "telegram_message_id": 583,
+              "resources": [],
+              "video_id": "8ybPFy12t2U",
+              "url": "https://www.youtube.com/watch?v=8ybPFy12t2U",
+              "duration_attempts": 1,
+              "duration_seconds": 10992,
+              "duration_checked": true
+            },
             {
               "id": "cv--1004201359575-574-OkFowg8_R_g",
               "source_key": "-1004201359575:574:OkFowg8_R_g",
@@ -19466,7 +19480,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 81
+              "duration_attempts": 82
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
