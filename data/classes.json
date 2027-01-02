@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-02T01:44:18.981680+00:00",
+  "updated_at": "2027-01-02T08:35:35.173291+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -28,6 +28,25 @@
         {
           "name": "BANGLA",
           "classes": [
+            {
+              "id": "cv--1003984486117-246-elSzRlRNS0g",
+              "source_key": "-1003984486117:246:elSzRlRNS0g",
+              "title": "প্রকৃতি প্রত্যয় ফেব্রুয়ারী ১৯৬৯",
+              "topic": "BANGLA",
+              "date": "2027-01-02T05:39:16+00:00",
+              "telegram_message_id": 246,
+              "resources": [
+                {
+                  "url": "https://t.me/c/3984486117/198/245",
+                  "label": "t.me"
+                }
+              ],
+              "video_id": "elSzRlRNS0g",
+              "url": "https://www.youtube.com/watch?v=elSzRlRNS0g",
+              "duration_attempts": 1,
+              "duration_seconds": 2766,
+              "duration_checked": true
+            },
             {
               "id": "cv--1003984486117-243-s5RvlZts_zI",
               "source_key": "-1003984486117:243:s5RvlZts_zI",
@@ -19480,7 +19499,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 84
+              "duration_attempts": 85
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
