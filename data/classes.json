@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-02T08:35:35.173291+00:00",
+  "updated_at": "2027-01-02T15:49:44.453635+00:00",
   "groups": [
     {
       "id": "-1003984486117",
@@ -18208,6 +18208,28 @@
               "duration_attempts": 1,
               "duration_seconds": 8670,
               "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-902-links",
+              "source_key": "-1004422905051:902:links",
+              "title": "FRC 27 CHEMISTRY 1ST PAPER",
+              "topic": "CHEMISTRY",
+              "date": "2026-11-28T15:25:24+00:00",
+              "telegram_message_id": 902,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4422905051/596/1065",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/596/1003",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/596/906",
+                  "label": "t.me"
+                }
+              ]
             }
           ]
         },
@@ -19499,7 +19521,7 @@
               ],
               "video_id": "-6DGtyfNEDs",
               "url": "https://www.youtube.com/watch?v=-6DGtyfNEDs",
-              "duration_attempts": 85
+              "duration_attempts": 86
             },
             {
               "id": "cv--1004422905051-976-5zikXmq87fM",
@@ -19576,6 +19598,52 @@
               "duration_attempts": 1,
               "duration_seconds": 9476,
               "duration_checked": true
+            },
+            {
+              "id": "cv--1004422905051-933-links",
+              "source_key": "-1004422905051:933:links",
+              "title": "FRC 27 PHYSICS 1ST PAPER",
+              "topic": "PHYSICS",
+              "date": "2026-11-30T10:16:38+00:00",
+              "telegram_message_id": 933,
+              "resources": [
+                {
+                  "url": "https://t.me/c/4422905051/595/1017",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/1027",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/1051",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/1063",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/1073",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/938",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/964",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/980",
+                  "label": "t.me"
+                },
+                {
+                  "url": "https://t.me/c/4422905051/595/992",
+                  "label": "t.me"
+                }
+              ]
             }
           ]
         }
